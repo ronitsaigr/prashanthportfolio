@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" fill="none" stroke-linejoin="round">
+ <defs>
+  <pattern id="grid" x="6" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#c1c1bb"/></pattern>
+  <linearGradient id="ink" x2=".6" y2="1"><stop stop-color="#444445"/><stop offset="1" stop-color="#141414"/></linearGradient>
+  <linearGradient id="sheet" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f6f6f3"/></linearGradient>
+ </defs>
+ <path fill="#e8e8e3" d="M0 0h480v340H0z"/><path fill="url(#grid)" d="M0 0h480v340H0z"/>
+ <g transform="rotate(-9 185 133)">
+  <path d="M121 81h143q22 0 22 22v82q0 22-22 22h-99l-41 27v-27h-3q-22 0-22-22v-82q0-22 22-22" fill="#adada6" stroke="#222" stroke-width="1.5"/>
+  <path d="M114 73h143q22 0 22 22v82q0 22-22 22h-99l-41 27v-27h-3q-22 0-22-22V95q0-22 22-22" fill="url(#sheet)" stroke="#222" stroke-width="1.5"/>
+  <path d="M122 110h118m-118 23h81m-81 23h48" stroke="#222" stroke-width="9" stroke-linecap="round"/>
+ </g>
+ <g transform="rotate(10 284 194)">
+  <path d="M222 127h145q21 0 21 21v87q0 21-21 21h-6v30l-47-30h-92q-21 0-21-21v-87q0-21 21-21" fill="#080808" stroke="#111"/>
+  <path d="M216 121h145q21 0 21 21v87q0 21-21 21h-6v30l-47-30h-92q-21 0-21-21v-87q0-21 21-21" fill="url(#ink)" stroke="#666"/>
+  <path d="M281 139q6 45 48 50-42 4-48 46-5-42-48-46 43-5 48-50" fill="#ff5021"/>
+  <path d="M328 134q3 18 21 21-18 3-21 21-3-18-21-21 18-3 21-21" fill="white"/>
+ </g>
+</svg>

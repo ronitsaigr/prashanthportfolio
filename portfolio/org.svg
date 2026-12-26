@@ -1,0 +1,27 @@
+<svg viewBox="0 0 480 340" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linejoin="round">
+ <defs>
+  <pattern id="grid" width="72" height="40" patternUnits="userSpaceOnUse">
+    <path d="m0 0 72 40M72 0 0 40" stroke="#48484a" stroke-width=".7"/>
+  </pattern>
+  <linearGradient id="plate" x2="1" y2=".4">
+    <stop stop-color="#545459"/><stop offset="1" stop-color="#242426"/>
+  </linearGradient>
+  <linearGradient id="paper" x2="1" y2="1">
+    <stop stop-color="#fff"/><stop offset="1" stop-color="#cecece"/>
+  </linearGradient>
+  <path id="layer" d="m230 42q10-6 20 0l125 68q11 6 0 12l-125 69q-10 5-20 0l-125-69q-11-6 0-12z"/>
+ </defs>
+ <path fill="#232324" d="M0 0h480v340H0z"/><path fill="url(#grid)" d="M0 0h480v340H0z"/>
+ <use href="#layer" y="132" fill="#141416" stroke="#767678"/>
+ <use href="#layer" y="118" fill="url(#plate)" stroke="#96969a"/>
+ <use href="#layer" y="107" fill="url(#plate)" stroke="#96969a"/>
+ <use href="#layer" y="96" fill="url(#plate)" stroke="#aaa"/>
+ <g stroke="#999" stroke-dasharray="4 5"><path d="M100 124v92m280-92v92M240 199v90"/></g>
+ <use href="#layer" y="62" fill="#bb3310" stroke="#ff6237"/>
+ <use href="#layer" y="54" fill="#ff5021" stroke="#ff825f"/>
+ <g stroke="#ffdace" stroke-width="1.1"><path d="m145 178 95 52 97-53M145 163l95 52 97-53M145 148l95 52 97-53"/></g>
+ <use href="#layer" y="11" fill="#a4a4a4" stroke="#fff"/>
+ <use href="#layer" fill="url(#paper)" stroke="#fff"/>
+ <path d="m240 76 37 20-37 20-37-20zm-42 23 37 20-37 20-37-20zm42 23 37 20-37 20-37-20z" fill="#222"/>
+ <path d="m282 99 37 20-37 20-37-20z" fill="#ff5021"/>
+</svg>
