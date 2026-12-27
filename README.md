@@ -14,8 +14,9 @@ To check direct static hosting, run `python3 -m http.server 8080` at the
 repository root. Keep both CNAME files in sync. The build rewrites public asset
 references for the GitHub Pages artifact.
 
-Check the project links at `#delivery`, `#orgmanager`, `#attribution` and `#support` on desktop and mobile.
-The `#capacity` planner runs locally in `portfolio/capacity.js`. Check the 28-video weekly limit with the sample values, then change review hours from 7 to 8 and confirm all 32 fit. Confirm that the project
-enquiry link fills in a topic without overwriting a visitor's message.
-The payment and support examples use fixed, illustrative records. The live
-form posts to FormSubmit. Intercept it when testing to avoid sending mail.
+Check #delivery, #orgmanager and #support on mobile and desktop. At #founders,
+select each question and verify the matching example and enquiry topic. With
+JavaScript off all five examples should be readable. Older #capacity and
+#attribution links map to the founder section and selected projects respectively.
+Check that changing the topic preserves an edited message. Intercept FormSubmit
+requests during testing to avoid sending mail.

@@ -34,10 +34,10 @@ document.addEventListener('keydown',event=>{
 const stories=document.querySelector('#stories')
 const dialog=document.querySelector('#case')
 const content=document.querySelector('#case-content')
-const legacy={'#faq':'#services','#/work/orgmanager':'#orgmanager','#/work/personal-ai-os':'#projects','#work':'#projects'}
+const legacy={'#capacity':'#founders','#attribution':'#projects','#faq':'#services','#/work/orgmanager':'#orgmanager','#/work/personal-ai-os':'#projects','#work':'#projects'}
 if(dialog.showModal){
   root.classList.add('has-dialog')
-  for(const card of document.querySelectorAll('.card, .product-link')){
+  for(const card of document.querySelectorAll('.card')){
     card.addEventListener('click',event=>{
       if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button) return
       event.preventDefault()
@@ -102,6 +102,17 @@ for(const demo of document.querySelectorAll('.demo')){
   }))
 }
 
+const questions=document.querySelectorAll('.questions button')
+function showAnswer(selected){
+  for(const button of questions){
+    const active=button===selected
+    button.setAttribute('aria-pressed',String(active))
+    document.getElementById(button.getAttribute('aria-controls')).hidden=!active
+  }
+}
+for(const question of questions) question.addEventListener('click',()=>showAnswer(question))
+showAnswer(questions[0])
+
 const form=document.querySelector('form')
 let draft=''
 for(const link of document.querySelectorAll('[data-topic]')){
@@ -110,7 +121,9 @@ for(const link of document.querySelectorAll('[data-topic]')){
     const project=link.closest('article')?.querySelector('h2')?.textContent.replace(/\.$/,'')
     const message=form.elements.message
     if(!message.value.trim() || message.value===draft){
-      draft=project ? 'I’d like to discuss a project similar to '+project+'.\n\n' : ''
+      const question=link.closest('.answer')?.querySelector('.prompt')?.textContent
+      draft=question ? question+'\n\nHere’s what’s happening on our team.\n' :
+        project ? 'I’d like to discuss a project similar to '+project+'.\n\n' : ''
       message.value=draft
     }
   })
