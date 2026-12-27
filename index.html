@@ -3,33 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f9f9f6">
+  <meta name="theme-color" content="#f8f7f1">
   <script>
     try {
       const saved=localStorage.getItem('pr-theme')
       document.documentElement.dataset.theme=saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
     } catch {}
   </script>
-  <title>Prashanth Rapelli — Business Operations &amp; Program Delivery</title>
-  <meta name="description" content="Prashanth Rapelli leads business operations and cross-functional programs. Explore operating results, a delivery rollout and a weekly operations review with SQL.">
+  <title>Prashanth Rapelli — VP, Systems &amp; Operations</title>
+  <meta name="description" content="Prashanth Rapelli, Vice President of Systems and Operations. Leadership across client delivery, business planning, product investment and applied AI.">
   <link rel="canonical" href="https://prashanthrapelli.online/">
   <link rel="icon" type="image/svg+xml" href="./portfolio/mark.svg">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Prashanth Rapelli — Business Operations &amp; Program Delivery">
-  <meta property="og:description" content="I’ve led 60+ people across five functions and launched a product that reached 900 copies in three months. See my projects and a weekly operations review.">
+  <meta property="og:title" content="Prashanth Rapelli — VP, Systems &amp; Operations">
+  <meta property="og:description" content="How I work with founders on margin, accountability and the systems behind client delivery. Explore my track record and a sample CEO briefing.">
   <meta property="og:url" content="https://prashanthrapelli.online/">
   <meta property="og:image" content="https://prashanthrapelli.online/public/preview.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Prashanth Rapelli — Business Operations and Program Delivery">
+  <meta property="og:image:alt" content="Prashanth Rapelli — VP, Systems and Operations">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="./portfolio/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./portfolio/style.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Prashanth Rapelli","url":"https://prashanthrapelli.online/","sameAs":["https://www.linkedin.com/in/prashanthrapelli","https://github.com/ronitsaigr"],"knowsAbout":["Program management","Operational excellence","Business operations","Team leadership","Product development","Workflow automation","Artificial intelligence","Process improvement"]}
+  {"@context":"https://schema.org","@type":"Person","name":"Prashanth Rapelli","url":"https://prashanthrapelli.online/","sameAs":["https://www.linkedin.com/in/prashanthrapelli","https://github.com/ronitsaigr"],"jobTitle":"VP, Systems & Operations","knowsAbout":["Business planning","Organisational design","Service delivery","Program management","Operational excellence","Business operations","Team leadership","Product development","Workflow automation","Artificial intelligence","Process improvement"]}
   </script>
   <noscript><style>
-    .theme,.menu,.switches,.case-selector,.simulator,.lab-hint,.scope,.files{display:none!important}#founders .scenario+.scenario{border-top:1px solid var(--line);margin-top:38px;padding-top:38px}
+    .theme,.menu,.switches,.case-selector,.simulator,.lab-hint,.scope,.files,.settings{display:none!important}#founders .scenario+.scenario{border-top:1px solid var(--line);margin-top:38px;padding-top:38px}
     @media(max-width:780px){
       body .mast{position:relative}body .bar{height:auto;padding-block:14px;grid-template-columns:1fr auto}
       #nav{display:flex;flex-wrap:wrap;position:static;padding:10px 0 0;grid-row:2;grid-column:1/-1;box-shadow:none;justify-content:space-between;border:0;gap:8px}
@@ -39,7 +39,7 @@
   <script type="module" src="./portfolio/review.js"></script>
   <script type="module" src="./portfolio/scenarios.js"></script>
   <script type="module" src="./portfolio/main.js"></script>
-  <script type="module" src="./portfolio/sculpture.js"></script>
+  <script type="module" src="./portfolio/brief.js"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -47,20 +47,14 @@
     <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
     <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18M4 13l8 8 8-8"/></symbol>
     <symbol id="plus" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></symbol>
-    <symbol id="brand" viewBox="0 0 78 42">
-      <path fill="currentColor" fill-rule="evenodd" d="M1 40V2h17.6C37 2 37 28.4 18.6 28.4h-8V40zm9.6-19.7h7.1c6.6 0 6.6-10.1 0-10.1h-7.1zM34 40V2h17.1c15.6 0 18.3 18.2 6.8 24.1L66 40H55l-7-12.7h-4.5V40zm9.5-20.2h7c6.7 0 6.7-9.6 0-9.6h-7z"/>
-      <circle fill="#ff4e1e" cx="72" cy="35" r="5.2"/>
-    </symbol>
   </svg>
   <header class="mast">
     <div class="wrap bar">
-      <a class="brand" href="#top" aria-label="Prashanth Rapelli home"><svg aria-hidden="true"><use href="#brand"/></svg></a>
+      <a class="brand" href="#top" aria-label="Prashanth Rapelli home"><span aria-hidden="true">PR<span>.</span></span></a>
       <nav id="nav" aria-label="Main navigation">
-        <a href="#experience">Results</a>
-        <a href="#projects">Projects</a>
-        <a href="#review">Work sample</a>
-        <a href="#founders">Cases</a>
-        <a href="#services">Roles</a>
+        <a href="#experience">Leadership</a>
+        <a href="#brief">CEO brief</a>
+        <a href="#founders">Decisions</a>
         <a href="#about">About</a>
       </nav>
       <div class="utilities">
@@ -68,148 +62,107 @@
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14a9 9 0 0 1-10.6-11A9.15 9.15 0 1 0 20.5 14Z"/></svg>
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg>
         </button>
-        <a class="pill talk" href="#contact">Let’s talk <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        <a class="pill talk" href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
       </div>
       <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
     </div>
   </header>
   <main id="main">
-    <section class="wrap hero" aria-labelledby="name">
-      <div class="intro">
-        <p class="eyebrow"><i></i>Business operations <b>/</b> Program delivery</p>
-        <h1 id="name">Prashanth<br>Rapelli<span>.</span></h1>
-        <p class="lead">I lead business operations and cross-functional programs. I plan staffing, fix delivery gaps and work with engineers to automate recurring tasks.</p>
-        <div class="actions">
-          <a class="pill dark" href="#experience">See my work <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
-          <a class="pill out" href="#contact" data-topic="Leadership opportunity">Discuss a role <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap">
+        <div class="intro">
+          <p class="eyebrow"><i></i>Vice President, Systems &amp; Operations</p>
+          <h1 id="name">Prashanth <br>Rapelli<span>.</span></h1>
+          <p class="lead">I work with founders to decide where to invest, what team leaders should own and how to keep client commitments as the business grows.</p>
+          <div class="actions">
+            <a class="pill dark" href="#experience">Leadership record <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+            <a class="textlink" href="#brief">Read the CEO brief <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
         </div>
       </div>
-      <div class="sculpture">
-        <div class="marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <svg class="orbit" viewBox="0 0 510 510" aria-hidden="true" fill="none" stroke="currentColor">
-          <circle cx="255" cy="255" r="235" stroke-dasharray="1 5.15" stroke-width="7"/>
-          <circle cx="255" cy="255" r="248" stroke-dasharray="1 30.165" stroke-width="8"/>
-          <circle cx="255" cy="255" r="219" opacity=".46"/>
-          <path d="M5 255h500M255 5v500" opacity=".42" stroke-dasharray="3 6"/>
-          <g stroke="var(--accent)" stroke-width="2.5" transform="rotate(36 255 255)">
-            <path d="M255 20a235 235 0 0 1 235 235" stroke-dasharray="1 5.15" stroke-width="9"/>
-            <circle cx="255" cy="20" r="4" fill="var(--accent)"/>
-            <path d="M255 484v22M5 255h21"/>
-          </g>
-        </svg>
-        <div class="figure">
-          <img alt="" width="1260" height="1260" fetchpriority="high" src="./portfolio/cube.webp">
-          <canvas role="button" tabindex="-1" aria-label="Interactive cube. Drag or use arrow keys to rotate. Press Enter to separate or reassemble the pieces. Home resets the view."></canvas>
-        </div>
-        <div class="hint">
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 14.5C4 14 1 12 1 9.5c0-3 5-5 11-5s11 2 11 5c0 2.6-3.5 4.7-9 5.1M16 11l-3.7 3.8 3.7 3.7"/></svg>
-          <span>Rotate</span><span class="divider"></span>
-          <button aria-pressed="false" aria-label="Separate cube pieces"><span>Expand</span><span>Reset</span></button>
-        </div>
-      </div>
+      <img class="bridge" src="./portfolio/bridge.svg" fetchpriority="high" width="820" height="660" alt="">
     </section>
-    <section class="wrap stats" aria-label="Career highlights">
-      <div><strong>10<span>+</span></strong><p>Years of experience</p></div>
-      <div><strong>60<span>+</span></strong><p>Team members led</p></div>
-      <div><strong>5</strong><p>Functions in one team</p></div>
-      <div><strong>900</strong><p>Copies sold in 3 months</p></div>
-    </section>
-    <section class="wrap block ruled record" id="experience" aria-labelledby="results-heading">
-      <p class="eyebrow"><i></i>Experience &amp; results</p>
-      <h2 id="results-heading">Work I’ve led<span>.</span></h2>
-      <div class="record-list">
+    <div class="scale band">
+      <dl class="wrap">
+        <div><dt>10+</dt><dd>Years in business <br>and operations</dd></div>
+        <div><dt>60+</dt><dd>People led across <br>five functions</dd></div>
+        <div><dt>₹6 Cr</dt><dd>Monthly revenue supported <br>by the operation I led</dd></div>
+      </dl>
+    </div>
+    <section class="wrap block" id="experience">
+      <p class="eyebrow"><i></i>Leadership record</p>
+      <h2>Decisions I’ve owned</h2>
+      <div class="record">
         <article>
-          <div><p class="tag">Program delivery · 2026</p><h3>Connecting two views of the same work</h3></div>
-          <div><p>We found an assignment on a team member’s task list that was missing from the client’s delivery plan. I worked with engineering to keep the two views in sync, then led training as the team moved to the new task manager.</p>
-          <p><strong>One ID now follows each deliverable</strong> from the brief through production and approval. The team can check the work against the contract timeline in the same portal.</p></div>
+          <header><p class="tag">2026 — Present</p><h3>VP, Systems &amp; Operations</h3><p>Client services</p></header>
+          <div><h4>Accountability for client delivery</h4>
+          <p>I’m accountable for client delivery across strategy, production and publishing. I took responsibility for final approval before publication and asked each strategy lead to define the standards for their clients.</p>
+          <p>To see where a commitment was at risk, I needed a reliable answer to one question. Does the work underway match what we promised? I led the rollout of an internal system that connects contract timelines to the team’s assignments. The two views now stay in sync.</p>
+          <a class="card textlink" href="#delivery">Inside the rollout <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></div>
         </article>
         <article>
-          <div><p class="tag">Product launch · 2024–2026</p><h3>Getting Powerguides into students’ hands</h3></div>
-          <div><p>I took a study guide from concept to launch. I set pricing, coordinated vendors and managed fulfilment. Students bought <strong>900 copies in the first three months.</strong></p>
-          <p>Across the wider education business, I used n8n, Razorpay webhooks and Google Sheets to connect payment records with reporting and onboarding.</p></div>
+          <header><p class="tag">2024 — 2026</p><h3>Senior Business Manager</h3><p>Education products</p></header>
+          <div><h4>Pricing and launching a new product</h4>
+          <p>I owned budgets, pricing and product priorities across an education business. For Powerguides, I took a printed study guide from concept to market. I set the price, coordinated suppliers and managed fulfilment. Students bought <strong>900 copies in the first three months.</strong></p>
+          <p>Across the wider business, I connected payment records to reporting and onboarding so that the team could follow a customer from payment through to access.</p></div>
         </article>
         <article>
-          <div><p class="tag">Business operations · 2021–2024</p><h3>Planning work across five functions</h3></div>
-          <div><p>I led <strong>60+ people</strong> across operations, student success, digital marketing, CRM and inside sales. I used demand forecasts to plan staffing and gave managers dashboards to spot unanswered customer requests.</p>
-          <p>I introduced follow-up procedures and manager reviews so each request had an owner and a next step.</p></div>
+          <header><p class="tag">2021 — 2024</p><h3>Associate General Manager</h3><p>Business operations</p></header>
+          <div><h4>One operating plan across five functions</h4>
+          <p>I led 60+ people across five functions supporting roughly ₹6 crore in monthly revenue. I used demand forecasts to plan staffing and brought customer follow-up, workload and payment status into the same management review.</p>
+          <p>Each manager could see which customers were waiting, who owned the next step and where the team needed help. That gave us a common basis for moving people between priorities.</p></div>
         </article>
       </div>
+      <div class="execprint"><button type="button" class="textlink" id="print">Print executive profile <svg class="icon" aria-hidden="true"><use href="#out"/></svg></button></div>
     </section>
 
-    <section id="projects" class="wrap block ruled">
-      <p class="eyebrow"><i></i>Projects</p>
-      <h2>What I shipped and tested<span>.</span></h2>
-      <div class="projects">
-        <article>
-          <a class="card" href="#delivery">
-            <div class="art"><img src="./portfolio/org.svg" alt="" width="480" height="340"></div>
-            <p class="tag">Program delivery / Rollout</p>
-            <h3>Delivery tracking <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3>
-            <p>Follow a sample project through writing, editing and approval. See how I set ownership, deadlines and escalation rules.</p>
-          </a>
-        </article>
-        <article>
-          <a class="card" href="#orgmanager">
-            <div class="art"><img src="./portfolio/workspace.svg" alt="" width="480" height="340"></div>
-            <p class="tag">Product / Released MVP</p>
-            <h3>OrgManager <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3>
-            <p>I designed and built the first version. Explore three screens for project ownership, management reporting and AI review.</p>
-          </a>
-        </article>
-        <article>
-          <a class="card" href="#support">
-            <div class="art"><img src="./portfolio/support.svg" alt="" width="480" height="340"></div>
-            <p class="tag">Applied AI / Prototype</p>
-            <h3>AI support agent <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3>
-            <p>I designed a support workflow with human approval. Try three order states to see when it drafts a reply, changes policy or asks for help.</p>
-          </a>
-        </article>
-      </div>
-    </section>
-
-    <section id="review" class="wrap block ruled" aria-labelledby="review-title">
-      <div class="review-head">
-        <div><p class="eyebrow"><i></i>Work sample &nbsp; / &nbsp; Synthetic data</p>
-          <h2 id="review-title">Weekly operations review<span>.</span></h2></div>
-        <p>We closed 60 more cases this week, yet more than twice as many finished late. Which team needs help first?</p>
-      </div>
-      <div class="report">
-        <div class="report-head">
-          <p class="tag">Week 4 vs week 3</p>
-          <div class="scope" role="group" aria-label="Filter by queue">
-            <button aria-pressed="true">All queues</button><button aria-pressed="false">Intake</button><button aria-pressed="false">Verification</button><button aria-pressed="false">Fulfilment</button>
+    <section class="memo" id="brief" aria-labelledby="memo-title">
+      <div class="wrap block">
+        <p class="eyebrow"><i></i>CEO brief &nbsp; / &nbsp; Illustrative business case</p>
+        <h2 id="memo-title">Where should the next ₹3.6 crore go?</h2>
+        <p class="dek">A services company earns ₹18 crore in operating profit on ₹120 crore of annual revenue. The CEO wants to take on more work while protecting a 15% operating margin. I’d compare a new delivery team with an investment in automation.</p>
+        <div class="sheet">
+          <div class="settings">
+            <p class="tag">Annual demand for new work</p>
+            <div class="choices" role="group" aria-label="Annual demand for new work">
+              <button data-demand="8" aria-pressed="false">Downside <b>₹8 Cr</b></button>
+              <button data-demand="12" aria-pressed="true">Base case <b>₹12 Cr</b></button>
+              <button data-demand="18" aria-pressed="false">Upside <b>₹18 Cr</b></button>
+            </div>
           </div>
-        </div>
-        <div class="scores"><div class="score"><span>Completed</span><strong>1,200</strong><small>W3 · 1,140</small></div><div class="score"><span>On time</span><strong>89.5%</strong><small>W3 · 95.0%</small></div><div class="score"><span>Rework</span><strong>5.5%</strong><small>W3 · 5.0%</small></div><div class="score"><span>Cost / case</span><strong>₹125.00</strong><small>W3 · ₹120.00</small></div><div class="score"><span>Open at close</span><strong>208</strong><small>W3 · 140</small></div></div>
-        <div class="analysis">
-          <div class="trend">
-            <h3>On-time completion</h3>
-            <p>Target ≥ 95% &nbsp;·&nbsp; Orange bars fall short</p><div class="week " style="--rate:95.7%"><span>W1</span><i aria-hidden="true"></i><b>95.7%</b></div><div class="week " style="--rate:95.7%"><span>W2</span><i aria-hidden="true"></i><b>95.7%</b></div><div class="week " style="--rate:95%"><span>W3</span><i aria-hidden="true"></i><b>95.0%</b></div><div class="week miss" style="--rate:89.5%"><span>W4</span><i aria-hidden="true"></i><b>89.5%</b></div>
+          <div id="recommendation" aria-live="polite" aria-atomic="true">
+            <div><p class="tag">My recommendation</p>
+              <h3 id="call">Fund a limited automation pilot.</h3></div>
+            <p id="reason">Automation would add ₹1.92 crore in annual operating profit. Hiring would add ₹1.20 crore and take the company below its margin target. I’d release ₹24 lakh for a pilot and hold the balance until we see the results.</p>
           </div>
-          <div class="decision" aria-live="polite" aria-atomic="true">
-            <h3 data-line>Verification accounts for 90 of 126 late completions.</h3>
-            <p data-line>I’d review the oldest verification cases before adding headcount. That queue received 70 more cases than it closed and accounts for 63 of the 69 additional late completions this week.</p>
-            <strong class="tag" data-line>Verification lead · Monday</strong>
-            <p data-line>Classify the 90 misses by cause. Test one fix on the largest group. Check on-time delivery and rework on Friday.</p>
+          <table>
+            <caption>Year one · projected impact</caption>
+            <thead><tr><th scope="col">Option</th><th scope="col">New spend</th><th scope="col">Added revenue</th><th scope="col">Added profit</th><th scope="col">Company margin</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Hold</th><td>₹0</td><td>₹0</td><td>₹0</td><td>15.00%</td></tr>
+              <tr><th scope="row">Hire 24 people</th><td>₹3.60 Cr</td><td>₹12.00 Cr</td><td>₹1.20 Cr</td><td>14.55%</td></tr>
+              <tr class="pick"><th scope="row">Automate</th><td>₹2.40 Cr</td><td>₹10.80 Cr</td><td>₹1.92 Cr</td><td>15.23%</td></tr>
+            </tbody>
+          </table>
+          <div class="conditions">
+            <h4>What would change my mind</h4>
+            <p id="gate">In 30 days, Delivery must show it can handle at least ₹9.6 crore of annualised work at the same quality. Finance must verify the full cost, including human review. If either test fails, stop the rollout.</p>
           </div>
-        </div>
-        <div class="report-foot">
-          <details>
-            <summary>How I calculated the metrics</summary>
-            <p>These 12 sample records cover three independent queues over four weeks. Each case belongs to one queue. The on-time rate is the share of completed cases finished by their deadline. Rework counts completed cases that needed at least one correction. The same case can count in both.</p>
-            <p>Cost per case divides weekly operating costs by completions. Closing backlog equals opening backlog plus arrivals minus completions. For all queues, I sum the counts before calculating rates. Cases still open don’t enter the on-time rate, so I’d check their age separately.</p>
+          <details class="appendix">
+            <summary>Assumptions and calculations</summary>
+            <p>All figures are hypothetical. The existing business stays flat. Unserved new work carries no penalty. Each rupee of added revenue contributes 40 paise after variable costs, before the programme spend. These are first-year estimates with no ramp delay or tax effects.</p>
+            <p>Hiring costs ₹15 lakh per person including benefits. The team can serve up to ₹18 crore of new work. Automation handles 90% of new demand up to ₹12 crore of revenue. The ₹2.4 crore cost includes the pilot, technology and human review. The model assumes all other delivery costs sit in variable costs.</p>
+            <p>Added operating profit equals 40% of served revenue less programme spend. Company margin equals total operating profit divided by total revenue. At a 15% margin floor, hiring needs ₹14.4 crore of served demand and automation needs ₹9.6 crore. Among qualifying options, I’d choose the one with the highest added profit, subject to delivery quality.</p>
           </details>
-          <div class="files"><a download="weekly-operations.csv">Data CSV ↓</a><a download="weekly-review.sql">SQLite query ↓</a></div>
         </div>
       </div>
     </section>
-
     <section class="band" id="founders" aria-labelledby="founder-title">
       <div class="wrap block">
         <div class="lab-head">
-          <div><p class="eyebrow"><i></i>For founders &amp; co-founders</p>
-            <h2 id="founder-title">Decisions at scale<span>.</span></h2></div>
-          <p>Three business simulations with illustrative numbers. <span class="lab-hint">Change the assumptions to see when I’d change my decision.</span></p>
+          <div><p class="eyebrow"><i></i>Strategy &amp; execution</p>
+            <h2 id="founder-title">Investment decisions</h2></div>
+          <p>Three hypothetical businesses. <span class="lab-hint">Adjust the numbers to see when I’d expand, pause or stop each investment.</span></p>
         </div>
         <div class="case-selector" role="group" aria-label="Choose a business simulation">
           <button type="button" aria-pressed="true" aria-controls="dispatch"><span>01</span>Logistics<small>1.2M orders / month</small></button>
@@ -220,7 +173,7 @@
           <div class="case-grid">
             <div class="brief">
               <p class="tag">01 &nbsp; / &nbsp; Logistics &nbsp; · &nbsp; 1.2M orders / month</p>
-              <h3>Should we pair more deliveries?</h3>
+              <h3>How much delivery risk is worth the savings?</h3>
               <p>A delivery network wants to put two orders on one route. The second stop saves a trip, but late arrivals eat into the savings. I’d test whether the savings hold up while keeping late orders at or below 5%.</p>
               <noscript><p>At 40% pairing and two extra late orders per hundred paired, I’d test the change in one region. At three, I’d hold it even if the savings look good.</p></noscript>
               <div class="verdict" role="status" aria-atomic="true"><strong></strong><p></p></div>
@@ -250,7 +203,7 @@
           <div class="case-grid">
             <div class="brief">
               <p class="tag">02 &nbsp; / &nbsp; Product &nbsp; · &nbsp; 50,000 new teams / month</p>
-              <h3>Which teams should get a new first week?</h3>
+              <h3>Is a new onboarding experience worth ₹9 lakh?</h3>
               <p>A software company sees plenty of sign-ups, but most workspaces go quiet. I’d start with teams that import data and never invite a colleague. The real test is whether they’re still working together a month later.</p>
               <noscript><p>At a 30% target group and a 12 percentage point lift, the model adds 1,080 active teams after 30 days. I’d test that retention assumption before expanding.</p></noscript>
               <div class="verdict" role="status" aria-atomic="true"><strong></strong><p></p></div>
@@ -309,52 +262,67 @@
       </div>
     </section>
 
-    <section id="services" class="wrap split block ruled">
-      <div>
-        <p class="eyebrow"><i></i>Leadership roles</p>
-        <h2>Where I fit<span>.</span></h2>
-        <p>I’m looking for a leadership role in business operations or program delivery. I’m based in Hyderabad and open to remote teams or hybrid work in Bengaluru.</p>
-        <a class="pill dark out" href="#contact" data-topic="Leadership opportunity">Discuss a role <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+    <section class="wrap block" id="projects">
+      <p class="eyebrow"><i></i>Selected work</p>
+      <h2>Systems behind the decisions</h2>
+      <a class="card project" href="#orgmanager"><span>OrgManager <small>Founder · product MVP</small></span><span>How I designed a shared view of ownership, deadlines and decisions across teams.</span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+      <a class="card project" href="#support"><span>AI support policy <small>Client prototype</small></span><span>Where I’d let an AI assistant act and which decisions a person must approve.</span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+    <details id="review" class="appendix"><summary>Service performance <small>Weekly review · sample data and SQL</small></summary>
+      <div class="review-head">
+        <div><p class="eyebrow"><i></i>Work sample &nbsp; / &nbsp; Synthetic data</p>
+          <h3 id="review-title">Weekly operations review<span>.</span></h3></div>
+        <p>We closed 60 more cases this week, yet more than twice as many finished late. Which team needs help first?</p>
       </div>
-      <div class="list">
-        <details id="consulting" open>
-          <summary>Senior Manager, Business Operations</summary>
-          <p>I can own staffing, operating costs, quality and delivery across teams. I’d run the weekly review, agree on corrective actions and check the results with each team lead.</p>
-          <a class="textlink" href="#contact" data-topic="Operations leadership">Discuss operations <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-        </details>
-        <details>
-          <summary>Senior Program Manager, Operations</summary>
-          <p>I can take a cross-team program from a founder’s brief through launch. I’ll agree on success measures, assign owners, track risks and give leadership a short list of decisions that need their input.</p>
-          <a class="textlink" href="#contact" data-topic="Program delivery">Discuss a program ↗</a>
-        </details>
-        <details>
-          <summary>Product Operations Lead</summary>
-          <p>I’ll sit with the people doing the work, turn recurring problems into product requirements and work with engineering through launch. I’ll run training and check whether the team keeps using the tool.</p>
-          <a class="textlink" href="#contact" data-topic="Product development">Discuss a product <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-        </details>
-        <details id="training">
-          <summary>AI Transformation Program Manager</summary>
-          <p>I’d select a process with measurable delays, record the current cost and error rate, then test automation against that baseline. I’d train the team and track adoption, exceptions and time saved after review.</p>
-          <a class="textlink" href="#contact" data-topic="AI and automation">Discuss a workflow <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-        </details>
+      <div class="report">
+        <div class="report-head">
+          <p class="tag">Week 4 vs week 3</p>
+          <div class="scope" role="group" aria-label="Filter by queue">
+            <button aria-pressed="true">All queues</button><button aria-pressed="false">Intake</button><button aria-pressed="false">Verification</button><button aria-pressed="false">Fulfilment</button>
+          </div>
+        </div>
+        <div class="scores"><div class="score"><span>Completed</span><strong>1,200</strong><small>W3 · 1,140</small></div><div class="score"><span>On time</span><strong>89.5%</strong><small>W3 · 95.0%</small></div><div class="score"><span>Rework</span><strong>5.5%</strong><small>W3 · 5.0%</small></div><div class="score"><span>Cost / case</span><strong>₹125.00</strong><small>W3 · ₹120.00</small></div><div class="score"><span>Open at close</span><strong>208</strong><small>W3 · 140</small></div></div>
+        <div class="analysis">
+          <div class="trend">
+            <h3>On-time completion</h3>
+            <p>Target ≥ 95% &nbsp;·&nbsp; Orange bars fall short</p><div class="week " style="--rate:95.7%"><span>W1</span><i aria-hidden="true"></i><b>95.7%</b></div><div class="week " style="--rate:95.7%"><span>W2</span><i aria-hidden="true"></i><b>95.7%</b></div><div class="week " style="--rate:95%"><span>W3</span><i aria-hidden="true"></i><b>95.0%</b></div><div class="week miss" style="--rate:89.5%"><span>W4</span><i aria-hidden="true"></i><b>89.5%</b></div>
+          </div>
+          <div class="decision" aria-live="polite" aria-atomic="true">
+            <h3 data-line>Verification accounts for 90 of 126 late completions.</h3>
+            <p data-line>I’d review the oldest verification cases before adding headcount. That queue received 70 more cases than it closed and accounts for 63 of the 69 additional late completions this week.</p>
+            <strong class="tag" data-line>Verification lead · Monday</strong>
+            <p data-line>Classify the 90 misses by cause. Test one fix on the largest group. Check on-time delivery and rework on Friday.</p>
+          </div>
+        </div>
+        <div class="report-foot">
+          <details>
+            <summary>How I calculated the metrics</summary>
+            <p>These 12 sample records cover three independent queues over four weeks. Each case belongs to one queue. The on-time rate is the share of completed cases finished by their deadline. Rework counts completed cases that needed at least one correction. The same case can count in both.</p>
+            <p>Cost per case divides weekly operating costs by completions. Closing backlog equals opening backlog plus arrivals minus completions. For all queues, I sum the counts before calculating rates. Cases still open don’t enter the on-time rate, so I’d check their age separately.</p>
+          </details>
+          <div class="files"><a download="weekly-operations.csv">Data CSV ↓</a><a download="weekly-review.sql">SQLite query ↓</a></div>
+        </div>
       </div>
-    </section>
+    </details>
 
-    <section id="about" class="wrap block ruled split">
-      <div><p class="eyebrow"><i></i>About me</p><h2>How I work<span>.</span></h2><div class="byline"><img src="./portfolio/prashanth.png" alt="Prashanth Rapelli" width="68" height="68" loading="lazy"><div>Prashanth Rapelli<small>Hyderabad, India · Remote</small></div></div></div>
-      <div class="bio">
-        <p>When someone tells me a process is slow, I ask, “Can you show me the last one?”</p>
-        <p>If onboarding takes too long, I want to walk through the last customer’s experience with the person who handled it. A report might show a three-day delay. The person doing the work can tell me what they spent those three days waiting for.</p>
-        <p>Sometimes a team lead needs the authority to make a decision. Sometimes we need to change the product. I work with the team to test the fix and see whether the next customer has a better experience.</p>
+    </section>
+    <section id="about" class="wrap block split">
+      <div>
+        <p class="eyebrow"><i></i>About me</p>
+        <h2>Working with founders</h2>
+        <div class="byline"><img width="86" height="86" src="./portfolio/prashanth.png" alt="Prashanth Rapelli" loading="lazy"><div>Prashanth Rapelli<small>Hyderabad, India</small></div></div>
+      </div>
+      <div class="bio" id="services">
+        <p>One of the first things I ask a founder is, “Which decisions keep coming back to you?”</p>
+        <p>Take a late client delivery. If the team lead can move a deadline inside the team, that’s theirs to decide. If meeting it means taking people away from another client, I own the trade-off. If we keep making that choice, the scope or price needs to change.</p>
+        <p>That’s how I think about my role. I want the people closest to the work to have the authority to act, and the founder to know early when a commitment is at risk.</p>
         <a class="textlink" href="https://www.linkedin.com/in/prashanthrapelli" target="_blank" rel="me noopener">Connect on LinkedIn <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
       </div>
     </section>
-
     <section id="contact" class="band" tabindex="-1">
       <div class="wrap block split">
         <div>
           <p class="eyebrow"><i></i>Contact</p><h2>Let’s talk<span>.</span></h2>
-          <p>Hiring for operations or program delivery? Tell me about the team, the role and what you want to change in the first 90 days.</p>
+          <p>I’m open to VP and Head of Operations roles with remote teams or hybrid teams in Bengaluru. What decision would you want me to own in the first 90 days?</p>
           <a class="textlink" href="mailto:prashanthasai.rapelli@gmail.com">prashanthasai.rapelli@gmail.com <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
           <div class="links">
             <a href="https://www.linkedin.com/in/prashanthrapelli" target="_blank" rel="me noopener">LinkedIn <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
@@ -376,7 +344,7 @@
             <select name="interest" required>
               <option value="" selected disabled>Choose a topic</option>
               <option>Leadership opportunity</option><option>Operations leadership</option>
-              <option>Program delivery</option><option>Founder’s office</option><option>Hiring and capacity</option><option>Network operations</option>
+              <option>Business transformation</option><option>Founder’s office</option><option>Hiring and capacity</option><option>Network operations</option>
               <option>Cost and process improvement</option><option>Delivery operations</option>
               <option>Product development</option><option>Product and onboarding</option>
               <option>AI and automation</option><option>AI support workflows</option>
@@ -391,22 +359,22 @@
     </section>
   </main>
   <footer class="wrap">
-    <a class="brand" href="#top" aria-label="Prashanth Rapelli home"><svg aria-hidden="true"><use href="#brand"/></svg></a>
+    <a class="brand" href="#top" aria-label="Prashanth Rapelli home"><span aria-hidden="true">PR<span>.</span></span></a>
     <span>© 2026 Prashanth Rapelli</span>
     <a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
   </footer>
 
   <dialog id="case" aria-labelledby="case-title">
     <div class="case-head">
-      <span class="eyebrow"><i></i>Project overview</span>
+      <span class="eyebrow"><i></i>Implementation notes</span>
       <button aria-label="Close project" autofocus><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
     </div>
     <div id="case-content"></div>
   </dialog>
   <div id="stories">
     <article id="delivery">
-      <h2>Delivery tracking<span>.</span></h2>
-      <p class="tag">Program lead / Team rollout</p>
+      <h2>Client delivery and quality control</h2>
+      <p class="tag">VP, Systems &amp; Operations / Rollout</p>
       <p>A strategist could see a piece of work on their own list. The person checking the client’s deliverables couldn’t. Both were looking at the same assignment and getting different answers.</p>
       <h3>One assignment, two views</h3>
       <p>I worked with engineering to connect the client plan and each person’s task list. An assignment added on either side appears in both views. We also put contract timelines in the portal so the team could check delivery against the agreement.</p>
@@ -431,7 +399,7 @@
       <div class="actions"><a class="pill dark out" href="#contact" data-topic="Delivery operations">Discuss delivery <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></div>
     </article>
     <article id="orgmanager">
-      <h2>OrgManager<span>.</span></h2>
+      <h2>OrgManager</h2>
       <p class="tag">Founder &amp; product builder</p>
       <p>When a project slips, a manager needs to know what’s waiting, who owns it and where a decision would help. I built OrgManager to put that information in one workspace.</p>
       <h3>What I built</h3>
@@ -458,7 +426,7 @@
     </article>
 
     <article id="support">
-      <h2>AI support agent<span>.</span></h2>
+      <h2>Who can make a promise to a customer?</h2>
       <p class="tag">Client proof of concept / Jira / LangGraph</p>
       <p>The risky part of a cancellation request is promising something the team can’t do. A polite reply is still a mistake if the order has shipped.</p>
       <h3>Where a person steps in</h3>

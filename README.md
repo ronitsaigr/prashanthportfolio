@@ -36,3 +36,14 @@ rows. To reproduce, run the downloaded query in SQLite 3.25 or later. Week 4
 across all queues should show 1,200 completions, 89.5% on time, 5.5% rework,
 ₹125 per case, 208 open cases and 126 late completions. Check that each queue's
 closing backlog becomes next week's opening count. Never put client data here.
+
+## Executive profile
+
+The live page uses portfolio/bridge.svg for its hero and public/preview.jpg
+for link previews. Print the leadership record from #experience to get a
+one-page profile. The CEO brief at #brief is a hypothetical allocation of
+up to ₹3.6 crore. portfolio/brief.js compares annual operating profit for
+three choices subject to a 15% minimum margin. Test annual demand of ₹8,
+₹12 and ₹18 crore. The expected decisions are hold, pilot automation and
+hire in stages respectively. The baseline is ₹120 crore revenue and ₹18
+crore operating profit. No figures from the brief belong in the career record.

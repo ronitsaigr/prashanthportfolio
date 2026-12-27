@@ -3,7 +3,7 @@ const toggle=document.querySelector('.theme')
 function setTheme(dark) {
   root.dataset.theme=dark ? 'dark' : 'light'
   toggle.setAttribute('aria-pressed',String(dark))
-  document.querySelector('meta[name=theme-color]').content=dark ? '#141414' : '#f9f9f6'
+  document.querySelector('meta[name=theme-color]').content=dark ? '#0e2234' : '#f8f7f1'
 }
 setTheme(root.dataset.theme==='dark')
 toggle.addEventListener('click',()=>{
@@ -70,16 +70,16 @@ function syncProject(){
   } else if (article && (legacy[location.hash] || !article.closest('#stories'))) {
     if (article.matches('details')) article.open=true
     if(location.hash==='#contact') document.querySelector('#contact').focus({preventScroll:true})
-    if(!wasOpen || hash!=='#projects') article.scrollIntoView()
+    if(!wasOpen || !['#projects','#experience'].includes(hash)) article.scrollIntoView()
   }
 }
 function closeProject(){
-  const trigger=document.querySelector('#projects a[href="#'+content.firstElementChild.dataset.slug+'"]')
+  const trigger=document.querySelector('a.card[href="#'+content.firstElementChild.dataset.slug+'"]')
   if(history.state?.project===location.hash) {
     history.back()
     return
   }
-  history.replaceState(null,'','#projects')
+  history.replaceState(null,'',trigger?.closest('section')?.id==='experience'?'#experience':'#projects')
   syncProject()
   trigger?.focus({preventScroll:true})
   trigger?.scrollIntoView({block:'center'})
@@ -142,3 +142,4 @@ window.addEventListener('scroll',()=>{
   requestAnimationFrame(()=>{highlight();pending=false})
 },{passive:true})
 highlight()
+document.querySelector('#print').addEventListener('click',()=>window.print())
