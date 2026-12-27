@@ -34,10 +34,10 @@ document.addEventListener('keydown',event=>{
 const stories=document.querySelector('#stories')
 const dialog=document.querySelector('#case')
 const content=document.querySelector('#case-content')
-const legacy={'#/work/orgmanager':'#orgmanager','#/work/personal-ai-os':'#projects','#work':'#projects'}
+const legacy={'#faq':'#services','#/work/orgmanager':'#orgmanager','#/work/personal-ai-os':'#projects','#work':'#projects'}
 if(dialog.showModal){
   root.classList.add('has-dialog')
-  for(const card of document.querySelectorAll('.card')){
+  for(const card of document.querySelectorAll('.card, .product-link')){
     card.addEventListener('click',event=>{
       if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button) return
       event.preventDefault()
@@ -73,7 +73,7 @@ function syncProject(){
   }
 }
 function closeProject(){
-  const trigger=document.querySelector('.card[href="#'+content.firstElementChild.dataset.slug+'"]')
+  const trigger=document.querySelector('#projects a[href="#'+content.firstElementChild.dataset.slug+'"]')
   if(history.state?.project===location.hash) {
     history.back()
     return
@@ -104,20 +104,10 @@ for(const demo of document.querySelectorAll('.demo')){
 
 const form=document.querySelector('form')
 let draft=''
-for(const entry of document.querySelectorAll('.archive details')){
-  if(entry.querySelector('a')) continue
-  const enquiry=document.createElement('a')
-  enquiry.className='textlink'
-  enquiry.href='#contact'
-  enquiry.textContent='Discuss a similar project'
-  enquiry.dataset.topic='AI and automation sprint'
-  entry.append(enquiry)
-}
 for(const link of document.querySelectorAll('[data-topic]')){
   link.addEventListener('click',()=>{
     form.elements.interest.value=link.dataset.topic
-    const project=link.closest('.archive details')?.querySelector('summary')?.textContent ||
-      link.closest('article')?.querySelector('h2')?.textContent.replace(/\.$/,'')
+    const project=link.closest('article')?.querySelector('h2')?.textContent.replace(/\.$/,'')
     const message=form.elements.message
     if(!message.value.trim() || message.value===draft){
       draft=project ? 'I’d like to discuss a project similar to '+project+'.\n\n' : ''

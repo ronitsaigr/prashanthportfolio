@@ -10,18 +10,18 @@
       document.documentElement.dataset.theme=saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
     } catch {}
   </script>
-  <title>Prashanth Rapelli — Operations, Growth &amp; AI Automation</title>
-  <meta name="description" content="Explore Prashanth Rapelli’s work in operations, growth and AI automation, from leading teams of 100+ to building OrgManager, CRM workflows and payment systems.">
+  <title>Prashanth Rapelli — Business Operations &amp; AI Transformation</title>
+  <meta name="description" content="Prashanth Rapelli leads business operations and builds software for growing teams. Explore revenue and delivery systems, AI workflows and a free capacity planner.">
   <link rel="canonical" href="https://prashanthrapelli.online/">
   <link rel="icon" type="image/svg+xml" href="./portfolio/mark.svg">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Prashanth Rapelli — Operations, Growth &amp; AI Automation">
-  <meta property="og:description" content="A decade of leading teams and building the tools they use. Explore projects, results and ways to work together.">
+  <meta property="og:title" content="Prashanth Rapelli — Business Operations &amp; AI Transformation">
+  <meta property="og:description" content="See how I connect sales with delivery, reconcile payments and plan team capacity. Try the agency capacity planner with your own numbers.">
   <meta property="og:url" content="https://prashanthrapelli.online/">
   <meta property="og:image" content="https://prashanthrapelli.online/public/preview.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Prashanth Rapelli — Operations, Growth and AI Automation">
+  <meta property="og:image:alt" content="Prashanth Rapelli — Business Operations and AI Transformation">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="./portfolio/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./portfolio/style.css">
@@ -29,13 +29,14 @@
   {"@context":"https://schema.org","@type":"Person","name":"Prashanth Rapelli","url":"https://prashanthrapelli.online/","sameAs":["https://www.linkedin.com/in/prashanthrapelli","https://github.com/ronitsaigr"],"knowsAbout":["Business operations","Growth strategy","Product development","Workflow automation","Artificial intelligence","Revenue operations"]}
   </script>
   <noscript><style>
-    .theme,.menu,.switches{display:none}
+    .theme,.menu,.switches,#reset-plan,.rates{display:none}.model input{pointer-events:none}
     @media(max-width:780px){
       .mast{position:relative}.bar{height:auto;padding-block:14px;grid-template-columns:1fr auto}
       nav{display:flex;position:static;padding:10px 0 0;grid-row:2;grid-column:1/-1;box-shadow:none;justify-content:space-between;border:0;gap:8px}
       nav a{font-size:14px}
     }
   </style></noscript>
+  <script type="module" src="./portfolio/capacity.js"></script>
   <script type="module" src="./portfolio/main.js"></script>
   <script type="module" src="./portfolio/sculpture.js"></script>
 </head>
@@ -55,8 +56,8 @@
       <a class="brand" href="#top" aria-label="Prashanth Rapelli home"><svg aria-hidden="true"><use href="#brand"/></svg></a>
       <nav id="nav" aria-label="Main navigation">
         <a href="#projects">Work</a>
+        <a href="#capacity">Capacity planner</a>
         <a href="#services">Services</a>
-        <a href="#training">Training</a>
         <a href="#about">About</a>
       </nav>
       <div class="utilities">
@@ -72,9 +73,9 @@
   <main id="main">
     <section class="wrap hero" aria-labelledby="name">
       <div class="intro">
-        <p class="eyebrow"><i></i>Operations <b>/</b> Growth <b>/</b> AI automation</p>
+        <p class="eyebrow"><i></i>Business operations <b>/</b> AI transformation</p>
         <h1 id="name">Prashanth<br>Rapelli<span>.</span></h1>
-        <p class="lead">I help teams spot missed leads, track where revenue comes from and automate the work that slows them down.</p>
+        <p class="lead">I help founders close the gap between what sales promises and what customers get. I lead operations and build the tools my teams use.</p>
         <div class="actions">
           <a class="pill dark" href="#projects">View my work <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
           <a class="pill out" href="#contact" data-topic="Free discovery call">Request a free call <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
@@ -100,136 +101,149 @@
       <div><strong>₹6<span> Cr</span></strong><p>Monthly revenue supported</p></div>
     </section>
     <section id="projects" class="wrap block">
-      <p class="eyebrow"><i></i>Portfolio</p>
-      <h2>Selected work<span>.</span></h2>
+      <p class="eyebrow"><i></i>Selected work</p>
+      <h2>Systems I’ve built<span>.</span></h2>
       <div class="projects">
         <article>
-          <a class="card" href="#orgmanager">
+          <a class="card" href="#delivery">
             <div class="art"><img src="./portfolio/org.svg" alt="" width="480" height="340"></div>
-            <p class="tag">Product design &amp; development</p>
-            <h3>OrgManager <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3>
-            <p>One workspace for the people who win a customer and the people who deliver the work.</p>
+            <p class="tag">Agency operations / Rollout</p>
+            <h3>Client delivery <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3>
+            <p>A task appeared on the strategist’s list but was missing from the client plan. We fixed the handoff and rolled it out across the team.</p>
           </a>
         </article>
         <article>
           <a class="card" href="#attribution">
             <div class="art"><img src="./portfolio/pay.svg" alt="" width="480" height="340"></div>
-            <p class="tag">Revenue operations</p>
+            <p class="tag">Revenue operations / Automation</p>
             <h3>Payment attribution <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3>
-            <p>A workflow that matches Razorpay payments to CRM activity and shows who gets credit for a sale.</p>
+            <p>A rep speaks to a lead. The lead pays through a campaign link. Who gets credit for the sale?</p>
           </a>
         </article>
         <article>
           <a class="card" href="#support">
             <div class="art"><img src="./portfolio/support.svg" alt="" width="480" height="340"></div>
-            <p class="tag">AI proof of concept</p>
+            <p class="tag">Applied AI / Prototype</p>
             <h3>AI support agent <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3>
-            <p>An assistant that checks cancellation requests against policy and drafts replies for a specialist to approve.</p>
+            <p>One cancellation request, three order histories. See when the agent drafts a reply and when it stops for a human check.</p>
           </a>
         </article>
       </div>
-      <details class="archive">
-        <summary><span class="closed">Explore 8 more projects</span><span class="opened">Show fewer projects</span><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
-        <div class="list">
-          <details><summary>Lead scoring and follow-up</summary>
-            <p>With thousands of leads, the team needed to know who to call first. I combined lead status, past replies, follow-up dates and signs of payment intent into a daily priority list. Managers could see the reasons for each recommendation.</p></details>
-          <details><summary>CRM and funnel redesign</summary>
-            <p>I reworked the sales pipeline around a few questions. Who owns this lead? When did we last speak? What happens next? Clear stage definitions and follow-up rules made stalled leads easier to spot.</p></details>
-          <details><summary>Manager reporting</summary>
-            <p>I brought lead allocation, overdue follow-ups and payment records together in a daily review built with CRM data and Google Sheets. Managers could start with the cases that needed a decision.</p></details>
-          <details><summary>Sales call coaching</summary>
-            <p>I built a common way to assess how a rep discovers a customer’s needs, explains a product and handles objections. Managers use the transcript to highlight a missed question and suggest what to try on the next call.</p></details>
-          <details><summary>Internal knowledge assistant</summary>
-            <p>I organised product documents and training material so the team could ask a question and check the source behind the answer before replying to a customer.</p></details>
-          <details><summary>Meeting follow-ups</summary>
-            <p>I connected transcripts to a workflow that separates decisions from open questions, identifies each owner and drafts a follow-up for review. An unassigned commitment stays visible until someone takes it on.</p></details>
-          <details><summary>AI implementation workshop</summary>
-            <p>I taught participants how to build a working support assistant. We followed a ticket from retrieval of the right policy to a draft response, then tested what should happen if a record is missing.</p>
-            <a class="textlink" href="#training">Explore training <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a></details>
-          <details><summary>Syllabus matching prototype</summary>
-            <p>Faculty can compare a syllabus with a sample content catalogue, check access and approve materials for a course. This independent demo runs in the browser using illustrative records.</p>
-            <a class="textlink" href="./public/jove-syllabus-to-adoption-engine/index.html" target="_blank" rel="noopener">Try the prototype <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></details>
-        </div>
-      </details>
+      <a class="product-link" href="#orgmanager">
+        <span class="tag">Founder / Product</span>
+        <strong>OrgManager</strong>
+        <span>How I connected the CRM, project plans and team responsibilities in one workspace.</span>
+        <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+      </a>
     </section>
 
-    <section class="band" id="experience">
-      <div class="wrap split block">
-        <div><p class="eyebrow"><i></i>Results</p><h2>What changed<span>.</span></h2></div>
-        <div class="wins">
-          <article><h3>26% higher sales efficiency</h3>
-            <p>I led a team of 60+ across sales, marketing, CRM and student success. We changed how we scored leads, scheduled follow-ups and used dashboards in manager reviews.</p></article>
-          <article><h3>27K to 400K+ subscribers</h3>
-            <p>I helped grow an education channel on YouTube. We used what students watched to plan content and connect each topic to relevant courses.</p></article>
-          <article><h3>900 copies sold</h3>
-            <p>I took Powerguides from an idea to a published study resource. I handled pricing, vendors, launch and fulfilment. We sold 900 copies in the first three months.</p></article>
+    <section id="capacity" class="band">
+      <div class="wrap block planner">
+        <div>
+          <p class="eyebrow"><i></i>Agency capacity planner</p>
+          <h2>Can we take on another client<span>?</span></h2>
+          <p>A team can have hours to spare and still miss a deadline. If every video needs approval from the same person, adding another editor won’t clear the queue.</p>
+          <p>In the sample week, the team has six editing hours to spare but needs another hour of review. Change the numbers to test your own week.</p>
+          <a class="textlink" href="#contact" data-topic="Delivery and capacity planning">Discuss your delivery process <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+        <div class="model" id="model" aria-label="Video production capacity" role="group">
+          <noscript><p>Enable JavaScript to change the sample numbers.</p></noscript>
+          <div class="model-head"><p class="tag">Sample week</p><button type="button" id="reset-plan">Reset</button></div>
+          <div class="work-inputs">
+            <label>Current videos<input id="current" type="number" min="0" max="10000" value="24" required></label>
+            <label>New videos<input id="incoming" type="number" min="0" max="10000" value="8" required></label>
+          </div>
+          <div class="capacity-head" aria-hidden="true"><span>Production stage</span><span>Hours needed</span><span>Hours available</span></div>
+          <div class="stage" data-rate="script-min">
+            <div><label for="writing">Scripting</label><small><span>30</span> min per video</small></div>
+            <div><span class="needed">16 h</span><div class="track"><i></i></div></div>
+            <input id="writing" aria-label="Scripting hours available" type="number" min="0" max="10000" value="20" required>
+          </div>
+          <div class="stage" data-rate="edit-min">
+            <div><label for="editing">Editing</label><small><span>90</span> min per video</small></div>
+            <div><span class="needed">48 h</span><div class="track"><i></i></div></div>
+            <input id="editing" aria-label="Editing hours available" type="number" min="0" max="10000" value="54" required>
+          </div>
+          <div class="stage" data-rate="review-min">
+            <div><label for="review">Review</label><small><span>15</span> min per video</small></div>
+            <div><span class="needed">8 h</span><div class="track"><i></i></div></div>
+            <input id="review" aria-label="Review hours available" type="number" min="0" max="10000" value="7" required>
+          </div>
+          <div class="verdict" role="status" aria-atomic="true">
+            <strong>28 of 32 videos fit this week.</strong>
+            <p>Review needs 1 more hour. You can take on 4 of the 8 new videos with the current team.</p>
+          </div>
+          <details class="method rates">
+            <summary>Adjust minutes per video</summary>
+            <div class="times">
+              <label>Scripting<input id="script-min" aria-label="Minutes per script" type="number" min="1" max="1440" value="30" required></label>
+              <label>Editing<input id="edit-min" aria-label="Minutes per edit" type="number" min="1" max="1440" value="90" required></label>
+              <label>Review<input id="review-min" aria-label="Minutes per review" type="number" min="1" max="1440" value="15" required></label>
+            </div>
+          </details>
+          <details class="method">
+            <summary>How the estimate works</summary>
+            <p>Divide each stage’s available minutes by the time per video and round down. The smallest result sets the weekly limit. Required hours are rounded up to the nearest hundredth. Enter hours after meetings, leave and a reserve for revisions. This assumes the same production time for every video and no wait for client feedback.</p>
+            <p>These are example timings. The calculation runs in your browser.</p>
+          </details>
         </div>
       </div>
     </section>
 
-    <section id="services" class="wrap split block">
+    <section class="wrap split block" id="experience">
       <div>
-        <p class="eyebrow"><i></i>Services</p><h2>Work with me<span>.</span></h2>
-        <p>Bring one problem to a free 30-minute call. We’ll trace where it starts and decide what to fix first.</p>
+        <p class="eyebrow"><i></i>Business results</p>
+        <h2>What changed<span>.</span></h2>
+      </div>
+      <div class="wins">
+        <article><h3>26% higher sales efficiency</h3>
+          <p>I led 60+ people across sales, CRM, marketing, student success and operations. We used replies, follow-up dates and payment intent to prioritise leads. Managers could see which customers were still waiting. I also managed forecasting and capacity planning for a business doing about ₹6 crore a month.</p></article>
+        <article><h3>46% more output</h3>
+          <p>At a 120-person operating unit, I redesigned how we scheduled work, standardised repeat tasks and introduced daily performance checks. We also brought costs down and improved profitability by about 30%.</p></article>
+        <article><h3>900 copies sold in three months</h3>
+          <p>I took Powerguides, a study resource for students, from concept to launch. I managed pricing, vendors and fulfilment. I also helped grow the education business’s YouTube channel from 27,000 to over 400,000 subscribers.</p></article>
+      </div>
+    </section>
+
+    <section id="services" class="wrap split block ruled">
+      <div>
+        <p class="eyebrow"><i></i>Work with me</p>
+        <h2>Where does work get stuck<span>?</span></h2>
+        <p>Bring one recent example to a free 30-minute call. We’ll trace it together and pick the first change worth testing.</p>
         <a class="pill dark out" href="#contact" data-topic="Free discovery call">Request a free call <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
       </div>
       <div class="list">
         <details id="consulting" open>
-          <summary>Revenue systems audit</summary>
-          <p>We map your customer journey from the first enquiry to payment. You get a prioritised list of gaps, owners and measures to track. A typical audit takes one week.</p>
-          <a class="textlink" href="#contact" data-topic="Revenue systems audit">Discuss an audit <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          <summary>Leads go quiet after the first call</summary>
+          <p>I’ll trace a sample of enquiries from first contact to payment. You’ll get a list of missed follow-ups, changes to make in the CRM and a weekly report showing which leads need attention.</p>
+          <a class="textlink" href="#contact" data-topic="Revenue systems audit">Plan a revenue audit <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
         </details>
         <details>
-          <summary>AI and automation sprint</summary>
-          <p>In a typical two to four week sprint, I build and test one workflow with your team. That could be routing leads, reconciling payments, preparing reports or drafting support replies.</p>
-          <a class="textlink" href="#contact" data-topic="AI and automation sprint">Discuss a sprint <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          <summary>Deadlines slip before anyone flags them</summary>
+          <p>I’ll map what each client has been promised against the team’s available hours. We’ll agree who owns each stage, what needs approval and when to flag a delay. I can run the weekly review as your fractional operations lead.</p>
+          <a class="textlink" href="#contact" data-topic="Fractional operations leadership">Discuss operations support <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
         </details>
         <details>
-          <summary>Fractional operations leadership</summary>
-          <p>I work with your team one or two days a week on revenue planning, CRM adoption, delivery and performance reviews. For ongoing maintenance and improvements, I also offer a three-month minimum engagement.</p>
-          <a class="textlink" href="#contact" data-topic="Fractional operations leadership">Discuss ongoing support <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          <summary>Renewal risks surface too late</summary>
+          <p>I’d compare accounts you retained with accounts you lost. I’d use AI to pull specific promises from call notes, match them to delivery records and send the account owner a weekly list of unresolved commitments, each linked to its source. We’d check which warnings actually helped the team intervene.</p>
+          <a class="textlink" href="#contact" data-topic="Customer retention">Discuss retention <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
         </details>
-        <details>
-          <summary>AI voice and customer support</summary>
-          <p>I help you design consent checks, escalation rules and CRM updates for appointment calls and support requests. We can also flag accounts that need a personal follow-up before renewal.</p>
-          <a class="textlink" href="#contact" data-topic="AI voice and customer support">Discuss a use case <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        <details id="training">
+          <summary>Your team wants to put AI to work</summary>
+          <p>Pick a recurring task, like turning client calls into assigned work. In a workshop or build sprint, we’ll test it on sample records, measure the time it takes and agree what a person needs to check before anything goes out.</p>
+          <a class="textlink" href="#contact" data-topic="Company workshop">Plan a workshop <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
         </details>
-      </div>
-    </section>
-    <section id="training" class="wrap split block ruled">
-      <div><p class="eyebrow"><i></i>AI training</p><h2>Build it together<span>.</span></h2>
-        <p>Choose a two-hour talk, a one-day workshop, a three to five day bootcamp or a 30-hour programme.</p>
-      </div>
-      <div class="list">
-        <details open><summary>For companies</summary>
-          <p>Pick a task your team repeats every week. In a workshop, we build a working version together, test the tricky cases and decide which steps need human approval. A sales team might turn a call transcript into coaching notes and a follow-up draft.</p>
-          <a class="textlink" href="#contact" data-topic="Company workshop">Plan a team workshop <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></details>
-        <details><summary>For colleges and faculty</summary>
-          <p>Students and faculty practise research, no-code automation and AI agents through guided projects. Longer programmes include a portfolio project that students can demonstrate and explain.</p>
-          <a class="textlink" href="#contact" data-topic="College or faculty training">Plan a programme <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></details>
-        <details><summary>Public workshops</summary>
-          <p>Learn to use AI in your own work. Topics include research, career projects and connecting tools such as n8n, Google Sheets and WhatsApp. Tell me which topic you’d like to practise.</p>
-          <a class="textlink" href="#contact" data-topic="Public workshop">Ask about workshops <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></details>
       </div>
     </section>
 
     <section id="about" class="wrap block ruled split">
-      <div><p class="eyebrow"><i></i>About</p><h2>Hi, I’m Prashanth<span>.</span></h2></div>
+      <div><p class="eyebrow"><i></i>About me</p><h2>From sales to systems<span>.</span></h2></div>
       <div class="bio">
-        <p>I started in customer acquisition. Later, I ran operations for a 120-person unit and led teams across education, growth and technology.</p>
-        <p>I like to follow one customer through the whole process. When they pay, does the person handling delivery know what was promised?</p>
-        <p>That’s why I build software alongside the teams who use it. Sometimes a better handoff takes one change to a CRM field. Sometimes it takes a new product like OrgManager.</p>
-        <p>I’m based in Hyderabad, India. I work with teams remotely and speak English, Telugu, Hindi, Gujarati, Marathi and Kannada.</p>
+        <p>I started out selling to customers. Years later, I was the person responsible for making sure we delivered what we’d sold.</p>
+        <p>That’s why I like to start with one customer. I’ll pull up their first enquiry, read what the team promised, find the payment and follow the work through to delivery. The gaps usually show up when one person hands the job to another.</p>
+        <p>Sometimes the fix is agreeing who makes the next call. Other times, I’ll build a workflow or work with engineers to change the product. I stay involved until the team can run it.</p>
+        <p>I’m based in Hyderabad and work with teams remotely.</p>
         <a class="textlink" href="https://www.linkedin.com/in/prashanthrapelli" target="_blank" rel="me noopener">Connect on LinkedIn <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-      </div>
-    </section>
-    <section id="faq" class="wrap block ruled split">
-      <div><p class="eyebrow"><i></i>FAQ</p><h2>Before we start<span>.</span></h2></div>
-      <div class="list">
-        <details><summary>Can you work with our existing tools?</summary><p>Yes. I start by mapping what you already use. I’ve connected CRM systems, Razorpay, WhatsApp, Google Sheets and n8n through APIs and webhooks.</p></details>
-        <details><summary>Can we start with strategy alone?</summary><p>Yes. We can stop at a plan with priorities, owners and measures for your own team to implement.</p></details>
-        <details><summary>How do we handle sensitive data?</summary><p>We agree which tools can access which records, use sample data for early testing and identify decisions that need human approval. Please keep customer records and credentials out of your initial enquiry.</p></details>
-        <details><summary>How do pricing and timelines work?</summary><p>After the free call, I’ll propose the scope, price, timeline and how we’ll measure progress. We agree on those before any paid work starts.</p></details>
       </div>
     </section>
 
@@ -237,7 +251,7 @@
       <div class="wrap block split">
         <div>
           <p class="eyebrow"><i></i>Contact</p><h2>Let’s talk<span>.</span></h2>
-          <p>Tell me what’s slowing your team down, or share a project, workshop or role you have in mind.</p>
+          <p>Tell me about a missed sale, a late delivery or a process that takes too long. For a leadership role, tell me what you’d like me to own.</p>
           <a class="textlink" href="mailto:prashanthasai.rapelli@gmail.com">prashanthasai.rapelli@gmail.com <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
           <div class="links">
             <a href="https://www.linkedin.com/in/prashanthrapelli" target="_blank" rel="me noopener">LinkedIn <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
@@ -260,7 +274,8 @@
               <option value="" selected disabled>Choose a topic</option>
               <option>Free discovery call</option><option>Revenue systems audit</option>
               <option>AI and automation sprint</option><option>Fractional operations leadership</option>
-              <option>AI voice and customer support</option><option>Company workshop</option>
+              <option>Delivery and capacity planning</option><option>Customer retention</option>
+              <option>AI support workflows</option><option>Company workshop</option>
               <option>College or faculty training</option><option>Public workshop</option>
               <option>Product development</option><option>Leadership opportunity</option><option>Something else</option>
             </select>
@@ -286,12 +301,38 @@
     <div id="case-content"></div>
   </dialog>
   <div id="stories">
+    <article id="delivery">
+      <h2>Client delivery<span>.</span></h2>
+      <p class="tag">Operations lead / Agency workflow</p>
+      <p>A strategist could see a piece of work on their own list. The person checking the client’s deliverables couldn’t. Both were looking at the same assignment and getting different answers.</p>
+      <h3>One assignment, two views</h3>
+      <p>I worked with engineering to connect the client plan and each person’s task list. An assignment added on either side appears in both views. We also put contract timelines in the portal so the team could check delivery against the agreement.</p>
+      <h3>Getting the team onto the system</h3>
+      <p>I ran the rollout and training. We gave each deliverable a short ID so a script, an edit and a review could all point back to the right piece of work.</p>
+      <div class="demo">
+        <p class="tag">Follow a sample video</p>
+        <p>One client, one deadline. See what changes when the work moves between people.</p>
+        <div class="switches" role="group" aria-label="Workflow stage">
+          <button aria-pressed="true">Script</button>
+          <button aria-pressed="false">Edit</button>
+          <button aria-pressed="false">Approval</button>
+        </div>
+        <div class="panels" aria-live="polite">
+          <div><strong>ACM_DEC_VAL_3 · Writer</strong><p>Due Monday. Link the script to the brief. The client plan shows the same deadline as the writer’s list.</p></div>
+          <div hidden><strong>ACM_DEC_VAL_3 · Editor</strong><p>Due Wednesday. The editor can open the approved script from the task. Missing footage puts the edit at risk and needs a follow-up today.</p></div>
+          <div hidden><strong>ACM_DEC_VAL_3 · Reviewer</strong><p>Due Thursday for a Friday release. Check the final cut against the brief and client guidelines. Return edits with a timestamp or approve it for scheduling.</p></div>
+        </div>
+      </div>
+      <h3>What I’d measure next</h3>
+      <p>Time waiting for approval, the share of work delivered on time and how often a finished piece goes back for changes. Those numbers would tell me where to focus the next week’s review.</p>
+      <div class="actions"><a class="pill dark out" href="#contact" data-topic="Delivery and capacity planning">Discuss delivery <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></div>
+    </article>
     <article id="orgmanager">
       <h2>OrgManager<span>.</span></h2>
       <p class="tag">Founder &amp; product builder</p>
-      <p>When sales closes a deal, the delivery team needs the customer’s history, the work promised and a named owner. If each lives in a different tool, someone has to reconstruct the deal.</p>
+      <p>A deal marked “won” tells the sales team it’s finished. For the delivery team, that’s day one. I built OrgManager around what the next person needs to know.</p>
       <h3>From deal to delivery</h3>
-      <p>I mapped the handoff, designed the workflows and built a web app that connects the CRM, projects and people. A manager can follow a deal into the work it creates and see which team owns the next step.</p>
+      <p>I mapped the steps from enquiry to project, designed the workflows and built the first web version. A manager can follow a customer from the sales pipeline into a project, see who owns it and check the next task.</p>
       <div class="demo gallery">
         <p class="tag">Product screenshots</p>
         <div class="switches" role="group" aria-label="Choose product screenshot">
@@ -316,9 +357,9 @@
     <article id="attribution">
       <h2>Payment attribution<span>.</span></h2>
       <p class="tag">Razorpay / CRM / Webhooks</p>
-      <p>A customer speaks with a rep and later pays through a campaign link. Both teams see a sale. Who should count it in their report?</p>
+      <p>The payment link tells us how the money came in. It doesn’t tell us who helped the customer decide. Treating the two as the same thing can give the wrong team credit.</p>
       <h3>One payment, one record</h3>
-      <p>I built a workflow that validates each payment, checks the customer’s CRM activity and applies agreed rules before updating revenue reports. The team can trace the decision back to the payment.</p>
+      <p>I used Razorpay webhooks to check incoming payments against CRM activity. The workflow applies the team’s attribution rules and updates the revenue report. If someone disputes a sale, the team can trace it back to the payment and the activity behind it.</p>
       <div class="demo">
         <p class="tag">Try a sample payment</p>
         <p>Explore three examples using simplified rules and fictional records.</p>
@@ -339,9 +380,9 @@
     <article id="support">
       <h2>AI support agent<span>.</span></h2>
       <p class="tag">Client proof of concept / Jira / LangGraph</p>
-      <p>A cancellation request sounds simple. Before replying, a specialist has to find the policy, match the account and confirm the order status.</p>
+      <p>The risky part of a cancellation request is promising something the team can’t do. A polite reply is still a mistake if the order has shipped.</p>
       <h3>Where a person steps in</h3>
-      <p>I designed an agent that retrieves the relevant procedure, checks sample order records and prepares a response for approval. A specialist makes the final decision.</p>
+      <p>I designed a prototype that retrieves the procedure, checks a sample order record and prepares a draft for a specialist. If the account can’t be matched, the agent stops. Only a person can approve the reply.</p>
       <div class="demo">
         <p class="tag">Try a sample ticket</p>
         <p>“Can you cancel my order?” Choose an order status to see a scripted example. Nothing is sent.</p>
@@ -351,12 +392,12 @@
           <button aria-pressed="false">No match</button>
         </div>
         <div class="panels" aria-live="polite">
-          <div><strong>Draft for approval</strong><p>“I found your order. It’s still being processed, so I’ve flagged your cancellation request for our team. We’ll confirm once it’s complete.”</p></div>
+          <div><strong>Draft for approval</strong><p>“Your order is still processing. We’ll check whether we can stop it before dispatch and confirm the outcome.”</p></div>
           <div hidden><strong>Switch to the returns policy</strong><p>“Your order has already shipped. I can help you check the return options once it arrives.”</p></div>
           <div hidden><strong>Pause for verification</strong><p>There’s no matching order. Ask a specialist to verify the reference before sharing any account details.</p></div>
         </div>
       </div>
-      <a class="pill dark out" href="#contact" data-topic="AI voice and customer support">Discuss a support workflow <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+      <a class="pill dark out" href="#contact" data-topic="AI support workflows">Discuss a support workflow <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
     </article>
   </div>
 </body>

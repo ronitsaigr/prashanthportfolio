@@ -14,8 +14,8 @@ To check direct static hosting, run `python3 -m http.server 8080` at the
 repository root. Keep both CNAME files in sync. The build rewrites public asset
 references for the GitHub Pages artifact.
 
-Check the project links at `#orgmanager`, `#attribution` and `#support` and the
-standalone syllabus demo at desktop and phone sizes. Confirm that the project
+Check the project links at `#delivery`, `#orgmanager`, `#attribution` and `#support` on desktop and mobile.
+The `#capacity` planner runs locally in `portfolio/capacity.js`. Check the 28-video weekly limit with the sample values, then change review hours from 7 to 8 and confirm all 32 fit. Confirm that the project
 enquiry link fills in a topic without overwriting a visitor's message.
 The payment and support examples use fixed, illustrative records. The live
 form posts to FormSubmit. Intercept it when testing to avoid sending mail.
