@@ -26,3 +26,13 @@ The calculations run locally in portfolio/scenarios.js.
   Older #capacity and #attribution links lead to the cases and work sections.
   Check that changing the topic preserves an edited message.
   Intercept FormSubmit requests during testing to avoid sending mail.
+
+## Hiring portfolio
+
+The #experience section shows reported results and the scope of each role.
+The #review project is an independent sample, with 12 synthetic aggregate
+records in portfolio/review.js. Its charts and CSV/SQLite exports use the same
+rows. To reproduce, run the downloaded query in SQLite 3.25 or later. Week 4
+across all queues should show 1,200 completions, 89.5% on time, 5.5% rework,
+₹125 per case, 208 open cases and 126 late completions. Check that each queue's
+closing backlog becomes next week's opening count. Never put client data here.
