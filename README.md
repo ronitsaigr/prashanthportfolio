@@ -1,22 +1,28 @@
 # Prashanth Rapelli
 
 Public portfolio at [prashanthrapelli.online](https://prashanthrapelli.online/).
-
-The live entry point is `index.html`. Content, project writeups and the enquiry
-form live there. The `portfolio/` directory contains the stylesheet, navigation
-and project behaviour, WebGL cube, static fallback, artwork and local Inter font.
-The older React source under `src/` is not mounted by the current homepage.
+The entry point is index.html. The active scripts, styles, illustrations and
+local Inter font live under portfolio/. The React source under src/ is inactive.
 
 ## Local checks
 
-Use Node 22 and run `npm ci`, then `npm run build` and `npm run preview`.
-To check direct static hosting, run `python3 -m http.server 8080` at the
-repository root. Keep both CNAME files in sync. The build rewrites public asset
-references for the GitHub Pages artifact.
+Use Node 22 and run npm ci, npm run build and npm run preview.
+For direct static hosting, serve the repository root with python3 -m http.server 8080.
+Keep both CNAME files in sync. The build rewrites public asset references.
 
-Check #delivery, #orgmanager and #support on mobile and desktop. At #founders,
-select each question and verify the matching example and enquiry topic. With
-JavaScript off all five examples should be readable. Older #capacity and
-#attribution links map to the founder section and selected projects respectively.
-Check that changing the topic preserves an edited message. Intercept FormSubmit
-requests during testing to avoid sending mail.
+The #founders cases are fictional business simulations. The links in each
+case credit the method only. Inputs, thresholds and results are illustrative.
+The calculations run locally in portfolio/scenarios.js.
+
+* #dispatch defaults to ₹18.84 lakh net monthly savings and 4.8% late.
+  Set additional delays to 3 and check that the decision changes to hold.
+* #adoption defaults to 1,080 additional active teams at day 30. Reducing
+  activation lift to four points puts the pilot over budget.
+* #automation defaults to ₹17.73 lakh in monthly cost equivalents. At 55%
+  lasting resolution the recommendation switches to drafts only.
+* Check the reset button, the model explanation, the 90-day plan and the
+  enquiry topic for each example. With scripts disabled all cases should remain readable.
+* Check #delivery, #orgmanager and #support on mobile and desktop.
+  Older #capacity and #attribution links lead to the cases and work sections.
+  Check that changing the topic preserves an edited message.
+  Intercept FormSubmit requests during testing to avoid sending mail.

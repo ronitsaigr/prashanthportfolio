@@ -47,7 +47,8 @@ if(dialog.showModal){
   }
 }
 function syncProject(){
-  const hash=legacy[location.hash] || location.hash
+  const hash=['#dispatch','#adoption','#automation'].includes(location.hash)
+    ? '#founders' : legacy[location.hash] || location.hash
   if(dialog.open && content.firstElementChild.dataset.slug===hash.slice(1)) return
   const article=document.getElementById(hash.slice(1))
   const wasOpen=dialog.open
@@ -102,17 +103,6 @@ for(const demo of document.querySelectorAll('.demo')){
   }))
 }
 
-const questions=document.querySelectorAll('.questions button')
-function showAnswer(selected){
-  for(const button of questions){
-    const active=button===selected
-    button.setAttribute('aria-pressed',String(active))
-    document.getElementById(button.getAttribute('aria-controls')).hidden=!active
-  }
-}
-for(const question of questions) question.addEventListener('click',()=>showAnswer(question))
-showAnswer(questions[0])
-
 const form=document.querySelector('form')
 let draft=''
 for(const link of document.querySelectorAll('[data-topic]')){
@@ -121,7 +111,7 @@ for(const link of document.querySelectorAll('[data-topic]')){
     const project=link.closest('article')?.querySelector('h2')?.textContent.replace(/\.$/,'')
     const message=form.elements.message
     if(!message.value.trim() || message.value===draft){
-      const question=link.closest('.answer')?.querySelector('.prompt')?.textContent
+      const question=link.closest('.scenario')?.querySelector('h3')?.textContent
       draft=question ? question+'\n\nHere’s what’s happening on our team.\n' :
         project ? 'I’d like to discuss a project similar to '+project+'.\n\n' : ''
       message.value=draft

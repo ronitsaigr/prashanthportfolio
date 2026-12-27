@@ -78,9 +78,11 @@ void main(){
   float grit=grain(gl_FragCoord.xy)-.5;
   vec3 carbon=vec3(.038,.04,.047)+vec3(.216,.227,.236)*light;
   vec3 orange=vec3(.93,.156,.024)+vec3(.37,.17,.025)*light;
-  vec3 c=mix(carbon,orange,hot);
-  c+=vec3(gloss*(1.-hot*.53)+.32*shine+.07*bounce);
-  c+=vec3(.083,.014,0.)*(1.-hot)*max(0.,1.-length(pos-vec3(1.,1.,-1.))*.65);
+  float silver=step(1.5,hot);
+  vec3 alloy=vec3(.49,.5,.515)+vec3(.49,.49,.49)*light+.16*side;
+  vec3 c=mix(mix(carbon,orange,min(hot,1.)),alloy,silver);
+  c+=vec3(gloss*(1.-min(hot,1.)*.53)+.32*shine+.07*bounce);
+  c+=vec3(.083,.014,0.)*(1.-min(hot,1.))*max(0.,1.-length(pos-vec3(1.,1.,-1.))*.65);
   gl_FragColor=vec4(c*ao+grit*.044,1.);
 }`
 
@@ -125,7 +127,8 @@ function initialise(host) {
       const lift=raised ? .78*(1-spread) : 0
       gl.uniform3f(u.origin,x,y,z)
       gl.uniform3f(u.centre,x*gap+lift*.5,y*gap+lift,z*gap-lift*.37)
-      gl.uniform1f(u.hot,hot ? 1 : 0)
+      const silver=(x===0 && z===1 && y===0) || (x===1 && z===0 && y===1) || (x===-1 && z===1 && y===-1)
+      gl.uniform1f(u.hot,hot ? 1 : silver ? 2 : 0)
       gl.uniform1f(u.twist,y===1 ? .023 : y===0 ? -.072 : 0)
       gl.drawArrays(gl.TRIANGLES,0,vertices.length/6)
     }
@@ -208,6 +211,11 @@ function initialise(host) {
   observer.observe(canvas)
   canvas.tabIndex=0
   host.classList.add('ready')
+  if(!motion.matches){
+    yaw-=.46
+    spread=.84
+    animate([...rest,0])
+  }
 }
 const sculpture=document.querySelector('.sculpture')
 if(sculpture) initialise(sculpture)

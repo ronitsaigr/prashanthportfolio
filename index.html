@@ -11,12 +11,12 @@
     } catch {}
   </script>
   <title>Prashanth Rapelli — Operations, Product &amp; Applied AI</title>
-  <meta name="description" content="Prashanth Rapelli leads operations, builds internal products and helps founders decide when to hire, what to automate and how to improve quality as teams grow.">
+  <meta name="description" content="Prashanth Rapelli leads operations and builds products. Explore his work and test three business decisions across logistics, software and AI support.">
   <link rel="canonical" href="https://prashanthrapelli.online/">
   <link rel="icon" type="image/svg+xml" href="./portfolio/mark.svg">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Prashanth Rapelli — Operations, Product &amp; Applied AI">
-  <meta property="og:description" content="How I work with founders on hiring, delegation, margins, customer onboarding and AI. Explore the teams I’ve led and the tools I’ve built.">
+  <meta property="og:description" content="What happens to delivery margins when orders run late? How many teams keep using a product? Explore my work and run three interactive business cases.">
   <meta property="og:url" content="https://prashanthrapelli.online/">
   <meta property="og:image" content="https://prashanthrapelli.online/public/preview.jpg">
   <meta property="og:image:width" content="1200">
@@ -29,13 +29,14 @@
   {"@context":"https://schema.org","@type":"Person","name":"Prashanth Rapelli","url":"https://prashanthrapelli.online/","sameAs":["https://www.linkedin.com/in/prashanthrapelli","https://github.com/ronitsaigr"],"knowsAbout":["Business operations","Team leadership","Product development","Workflow automation","Artificial intelligence","Process improvement"]}
   </script>
   <noscript><style>
-    .theme,.menu,.switches,.questions{display:none!important}#founders .answer .prompt{display:block;margin-bottom:18px}.answer+.answer{margin-top:20px}
+    .theme,.menu,.switches,.case-selector,.simulator,.lab-hint{display:none!important}#founders .scenario+.scenario{border-top:1px solid var(--line);margin-top:38px;padding-top:38px}
     @media(max-width:780px){
       body .mast{position:relative}body .bar{height:auto;padding-block:14px;grid-template-columns:1fr auto}
       #nav{display:flex;flex-wrap:wrap;position:static;padding:10px 0 0;grid-row:2;grid-column:1/-1;box-shadow:none;justify-content:space-between;border:0;gap:8px}
       #nav a{font-size:14px;padding:4px 0}
     }
   </style></noscript>
+  <script type="module" src="./portfolio/scenarios.js"></script>
   <script type="module" src="./portfolio/main.js"></script>
   <script type="module" src="./portfolio/sculpture.js"></script>
 </head>
@@ -54,8 +55,8 @@
     <div class="wrap bar">
       <a class="brand" href="#top" aria-label="Prashanth Rapelli home"><svg aria-hidden="true"><use href="#brand"/></svg></a>
       <nav id="nav" aria-label="Main navigation">
-        <a href="#projects">Work</a>
         <a href="#founders">For founders</a>
+        <a href="#projects">Work</a>
         <a href="#experience">Results</a>
         <a href="#services">Roles</a>
         <a href="#about">About</a>
@@ -75,21 +76,32 @@
       <div class="intro">
         <p class="eyebrow"><i></i>Operations <b>/</b> Product <b>/</b> Applied AI</p>
         <h1 id="name">Prashanth<br>Rapelli<span>.</span></h1>
-        <p class="lead">I help founders decide when to hire, what to automate and which decisions their teams can own. I lead operations and build internal tools.</p>
+        <p class="lead">I lead operations and build products for growing teams. I help founders decide where to invest, what to automate and when to hire.</p>
         <div class="actions">
-          <a class="pill dark" href="#projects">View my work <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+          <a class="pill dark" href="#founders">Explore cases <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
           <a class="pill out" href="#contact" data-topic="Leadership opportunity">Discuss a role <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
         </div>
       </div>
       <div class="sculpture">
         <div class="marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <svg class="orbit" viewBox="0 0 510 510" aria-hidden="true" fill="none" stroke="currentColor">
+          <circle cx="255" cy="255" r="235" stroke-dasharray="1 5.15" stroke-width="7"/>
+          <circle cx="255" cy="255" r="248" stroke-dasharray="1 30.165" stroke-width="8"/>
+          <circle cx="255" cy="255" r="219" opacity=".46"/>
+          <path d="M5 255h500M255 5v500" opacity=".42" stroke-dasharray="3 6"/>
+          <g stroke="var(--accent)" stroke-width="2.5" transform="rotate(36 255 255)">
+            <path d="M255 20a235 235 0 0 1 235 235" stroke-dasharray="1 5.15" stroke-width="9"/>
+            <circle cx="255" cy="20" r="4" fill="var(--accent)"/>
+            <path d="M255 484v22M5 255h21"/>
+          </g>
+        </svg>
         <div class="figure">
           <img alt="" width="1260" height="1260" fetchpriority="high" src="./portfolio/cube.webp">
           <canvas role="button" tabindex="-1" aria-label="Interactive cube. Drag or use arrow keys to rotate. Press Enter to separate or reassemble the pieces. Home resets the view."></canvas>
         </div>
         <div class="hint">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 14.5C4 14 1 12 1 9.5c0-3 5-5 11-5s11 2 11 5c0 2.6-3.5 4.7-9 5.1M16 11l-3.7 3.8 3.7 3.7"/></svg>
-          <span>Drag to rotate</span><span class="divider"></span>
+          <span>Rotate</span><span class="divider"></span>
           <button aria-pressed="false" aria-label="Separate cube pieces"><span>Expand</span><span>Reset</span></button>
         </div>
       </div>
@@ -97,11 +109,116 @@
     <section class="wrap stats" aria-label="Career highlights">
       <div><strong>10<span>+</span></strong><p>Years of experience</p></div>
       <div><strong>100<span>+</span></strong><p>Team members led</p></div>
-      <div><strong>46<span>%</span></strong><p>Increase in team output</p></div>
-      <div><strong><span>~</span>30%</strong><p>Improvement in profitability</p></div>
+      <div><strong>46<span>%</span></strong><p>Higher team output</p></div>
+      <div><strong><span>~</span>30<span>%</span></strong><p>Higher profitability</p></div>
     </section>
+    <section class="band" id="founders" aria-labelledby="founder-title">
+      <div class="wrap block">
+        <div class="lab-head">
+          <div><p class="eyebrow"><i></i>For founders &amp; co-founders</p>
+            <h2 id="founder-title">Decisions at scale<span>.</span></h2></div>
+          <p>Three business simulations with illustrative numbers. <span class="lab-hint">Change the assumptions to see when I’d change my decision.</span></p>
+        </div>
+        <div class="case-selector" role="group" aria-label="Choose a business simulation">
+          <button type="button" aria-pressed="true" aria-controls="dispatch"><span>01</span>Logistics<small>1.2M orders / month</small></button>
+          <button type="button" aria-pressed="false" aria-controls="adoption"><span>02</span>Product<small>50,000 new teams / month</small></button>
+          <button type="button" aria-pressed="false" aria-controls="automation"><span>03</span>Applied AI<small>240,000 requests / month</small></button>
+        </div>
+        <div class="scenario" id="dispatch">
+          <div class="case-grid">
+            <div class="brief">
+              <p class="tag">01 &nbsp; / &nbsp; Logistics &nbsp; · &nbsp; 1.2M orders / month</p>
+              <h3>Should we pair more deliveries?</h3>
+              <p>A delivery network wants to put two orders on one route. The second stop saves a trip, but late arrivals eat into the savings. I’d test whether the savings hold up while keeping late orders at or below 5%.</p>
+              <noscript><p>At 40% pairing and two extra late orders per hundred paired, I’d test the change in one region. At three, I’d hold it even if the savings look good.</p></noscript>
+              <div class="verdict" role="status" aria-atomic="true"><strong></strong><p></p></div>
+            </div>
+            <div class="simulator" role="group" aria-label="Logistics assumptions">
+              <div class="sim-top"><span class="tag">Net savings / month</span><button type="button">Reset</button></div>
+              <div class="reading" aria-live="polite" aria-atomic="true"></div>
+              <div class="plot" aria-hidden="true"></div>
+              <div class="axis" aria-hidden="true"><span>0%</span>Pairing rate<span>80%</span></div>
+              <div class="outputs"><div>Late orders<b></b></div><div>Extra late orders<b></b></div></div>
+                <div class="dial"><label for="dispatch0">Orders on paired routes</label><strong aria-hidden="true">40%</strong>
+                  <input id="dispatch0" type="range" min="0" max="80" step="5" value="40" data-suffix="%"></div>
+                <div class="dial"><label for="dispatch1">Extra delays per 100 paired orders</label><strong aria-hidden="true">2</strong>
+                  <input id="dispatch1" type="range" min="0" max="8" step="0.5" value="2" data-suffix=""></div>
+              <details class="math"><summary>How the numbers work</summary><p>Each paired order saves ₹9. Each extra late order costs ₹160 in credits and support. Subtract ₹9 lakh per month to operate the programme. The existing late rate is 4%. The limit is 5% across all orders. At zero pairing the programme stays off.</p></details>
+            </div>
+          </div>
+          <details class="plan">
+            <summary>My 90-day plan <span>01 / Logistics</span></summary>
+            <div class="phases"><div><span class="tag">Days 01–15</span><h4>Map the delays</h4><p>I’d ask dispatch to separate kitchen wait, pickup time and the second stop. Finance would reconcile actual credits against the ₹160 assumption. Averages can hide an entire neighbourhood running late.</p></div><div><span class="tag">Days 16–45</span><h4>Run a local trial</h4><p>Drivers share a queue, so one order can delay another. I’d randomly switch routing rules by zone and time block, leave a gap between blocks and compare similar lunch and dinner shifts.</p></div><div><span class="tag">Days 46–90</span><h4>Expand zone by zone</h4><p>I’d let regional leads expand only where net savings are positive and late orders stay at or below 5%. If a zone breaches the limit, it goes back to the original rule while we investigate.</p></div></div>
+          </details>
+          <div class="credit"><div><span>Method inspired by </span><a target="_blank" rel="noopener" href="https://careersatdoordash.com/blog/experiment-rigor-for-switchback-experiment-analysis/">Carla Sneider &amp; Yixin Tang · DoorDash <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a><p>Testing changes when customers share a delivery network.</p></div>
+            <a class="textlink" href="#contact" data-topic="Network operations">Discuss this case <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+        </div>
+        <div class="scenario" id="adoption">
+          <div class="case-grid">
+            <div class="brief">
+              <p class="tag">02 &nbsp; / &nbsp; Product &nbsp; · &nbsp; 50,000 new teams / month</p>
+              <h3>Which teams should get a new first week?</h3>
+              <p>A software company sees plenty of sign-ups, but most workspaces go quiet. I’d start with teams that import data and never invite a colleague. The real test is whether they’re still working together a month later.</p>
+              <noscript><p>At a 30% target group and a 12 percentage point lift, the model adds 1,080 active teams after 30 days. I’d test that retention assumption before expanding.</p></noscript>
+              <div class="verdict" role="status" aria-atomic="true"><strong></strong><p></p></div>
+            </div>
+            <div class="simulator" role="group" aria-label="Product assumptions">
+              <div class="sim-top"><span class="tag">Additional active teams / month</span><button type="button">Reset</button></div>
+              <div class="reading" aria-live="polite" aria-atomic="true"></div>
+              <div class="plot" aria-hidden="true"></div>
+              <div class="axis" aria-hidden="true"><span>5%</span>Share targeted<span>80%</span></div>
+              <div class="outputs"><div>Newly activated<b></b></div><div>Cost per extra active team<b></b></div></div>
+                <div class="dial"><label for="adoption0">Teams in the target group</label><strong aria-hidden="true">30%</strong>
+                  <input id="adoption0" type="range" min="5" max="80" step="5" value="30" data-suffix="%"></div>
+                <div class="dial"><label for="adoption1">Increase in first-week activation</label><strong aria-hidden="true">12 pp</strong>
+                  <input id="adoption1" type="range" min="0" max="30" step="1" value="12" data-suffix=" pp"></div>
+              <details class="math"><summary>How the numbers work</summary><p>50,000 teams join each month. Activation means two people edit the same project in week one. The base rate is 35% in this group. A lift of 12 percentage points (pp) brings it to 47%. Each percentage point of improvement adds one activation per 100 targeted teams. Assume 60% of extra activations translate into extra teams active on day 30. The pilot costs ₹9 lakh per monthly cohort. The ceiling is ₹1,000 per additional active team. Counts are rounded for display.</p></details>
+            </div>
+          </div>
+          <details class="plan">
+            <summary>My 90-day plan <span>02 / Product</span></summary>
+            <div class="phases"><div><span class="tag">Days 01–15</span><h4>Define a useful first week</h4><p>I’d interview teams that kept using the product and teams that left after importing. I’d check whether two members editing the same project is a better sign of lasting use than sending an invitation.</p></div><div><span class="tag">Days 16–45</span><h4>Change one moment</h4><p>I’d give a random half of eligible workspaces a shared project straight after import. The others keep the current experience. Everyone in a workspace gets the same version.</p></div><div><span class="tag">Days 46–90</span><h4>Wait for day 30</h4><p>Product would compare active workspaces across both groups after a full month. I’d expand only if cost per extra active team stays under budget and support requests per team don’t climb. More invitations alone wouldn’t justify a launch.</p></div></div>
+          </details>
+          <div class="credit"><div><span>Method inspired by </span><a target="_blank" rel="noopener" href="https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/">Rahul Vohra · Superhuman <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a><p>Looking at distinct groups of users to find where the product matters most.</p></div>
+            <a class="textlink" href="#contact" data-topic="Product and onboarding">Discuss this case <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+        </div>
+        <div class="scenario" id="automation">
+          <div class="case-grid">
+            <div class="brief">
+              <p class="tag">03 &nbsp; / &nbsp; Applied AI &nbsp; · &nbsp; 240,000 requests / month</p>
+              <h3>How much support should AI handle?</h3>
+              <p>A support team wants shorter queues. A bot can close a ticket in seconds and still leave the customer waiting. I’d count a resolution only if the issue stays closed for seven days.</p>
+              <noscript><p>At 50% coverage and 65% lasting resolution, I’d run a limited pilot. At 55% lasting resolution, I’d keep the system in draft mode even if the model shows a saving.</p></noscript>
+              <div class="verdict" role="status" aria-atomic="true"><strong></strong><p></p></div>
+            </div>
+            <div class="simulator" role="group" aria-label="Applied AI assumptions">
+              <div class="sim-top"><span class="tag">Net savings / month</span><button type="button">Reset</button></div>
+              <div class="reading" aria-live="polite" aria-atomic="true"></div>
+              <div class="plot" aria-hidden="true"></div>
+              <div class="axis" aria-hidden="true"><span>0%</span>AI coverage<span>80%</span></div>
+              <div class="outputs"><div>Resolved for 7 days<b></b></div><div>Human handoffs<b></b></div></div>
+                <div class="dial"><label for="automation0">Requests offered to AI</label><strong aria-hidden="true">50%</strong>
+                  <input id="automation0" type="range" min="0" max="80" step="5" value="50" data-suffix="%"></div>
+                <div class="dial"><label for="automation1">Resolved without a repeat request</label><strong aria-hidden="true">65%</strong>
+                  <input id="automation1" type="range" min="20" max="95" step="1" value="65" data-suffix="%"></div>
+              <details class="math"><summary>How the numbers work</summary><p>Each durable resolution avoids ₹60 of human handling. AI costs ₹8 per attempt. Unresolved cases still need the usual handling plus ₹15 for the handoff. People audit 5% of resolutions at ₹30 each. Monthly programme costs are ₹12 lakh when AI is on. At least 60% must stay resolved for seven days. The model assumes the team can put freed time to other work. These are estimated cost equivalents, not payroll reductions.</p></details>
+            </div>
+          </div>
+          <details class="plan">
+            <summary>My 90-day plan <span>03 / Applied AI</span></summary>
+            <div class="phases"><div><span class="tag">Days 01–15</span><h4>Draw the boundary</h4><p>I’d ask support leads to label the last month of cases by intent and consequence. Order status can enter the pilot. Refunds, identity issues and exceptions stay with a person.</p></div><div><span class="tag">Days 16–45</span><h4>Test in the background</h4><p>I’d replay resolved requests against current policy. Specialists would compare the draft with the correct action and flag unsupported promises. The first live group gets an immediate route to a person.</p></div><div><span class="tag">Days 46–90</span><h4>Make expansion reversible</h4><p>I’d review repeat contacts and sampled answers weekly. Any serious policy error pauses that category. I’d expand only above the quality floor, with positive savings and no increase in customer complaints.</p></div></div>
+          </details>
+          <div class="credit"><div><span>Method inspired by </span><a target="_blank" rel="noopener" href="https://www.intercom.com/blog/automate-customer-service-while-improving-customer-experience">Declan Ivory · Intercom <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a><p>Rolling out AI in stages and giving someone ownership of the knowledge it uses.</p></div>
+            <a class="textlink" href="#contact" data-topic="AI and automation">Discuss this case <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="projects" class="wrap block">
-      <p class="eyebrow"><i></i>Operations, product &amp; AI</p>
+      <p class="eyebrow"><i></i>My work</p>
       <h2>Selected projects<span>.</span></h2>
       <div class="projects">
         <article>
@@ -131,73 +248,10 @@
       </div>
     </section>
 
-    <section id="founders" class="band" aria-labelledby="founder-title">
-      <div class="wrap block decisions">
-        <div>
-          <p class="eyebrow"><i></i>For founders &amp; co-founders</p>
-          <h2 id="founder-title">What would I fix first<span>?</span></h2>
-          <div class="questions" role="group" aria-label="Choose a founder question">
-            <button type="button" aria-controls="answer-1" aria-pressed="true"><span aria-hidden="true">01</span>Do we need to hire?<svg class="icon" aria-hidden="true"><use href="#down"/></svg></button>
-            <button type="button" aria-controls="answer-2" aria-pressed="false"><span aria-hidden="true">02</span>Why does every decision come to me?<svg class="icon" aria-hidden="true"><use href="#down"/></svg></button>
-            <button type="button" aria-controls="answer-3" aria-pressed="false"><span aria-hidden="true">03</span>Why are margins shrinking?<svg class="icon" aria-hidden="true"><use href="#down"/></svg></button>
-            <button type="button" aria-controls="answer-4" aria-pressed="false"><span aria-hidden="true">04</span>Why do new customers drop off?<svg class="icon" aria-hidden="true"><use href="#down"/></svg></button>
-            <button type="button" aria-controls="answer-5" aria-pressed="false"><span aria-hidden="true">05</span>Where would AI help?<svg class="icon" aria-hidden="true"><use href="#down"/></svg></button>
-          </div>
-        </div>
-        <div class="answers" aria-live="polite" aria-atomic="true">
-          <div class="answer" id="answer-1">
-            <p class="prompt">Do we need to hire?</p>
-            <p class="tag">My approach &nbsp; / &nbsp; 01</p>
-            <h3>Check where the hours go.</h3>
-            <p>I’d look at how much of last week went into correcting work we’d already done. If the same mistake keeps coming back, I’d fix the cause and check the backlog again before opening a role.</p>
-            <blockquote><span class="tag">Example</span>If 200 of 1,000 hours go to rework, cutting that in half gives the team 100 hours back.</blockquote>
-            <p class="metric"><span class="tag">What I’d track</span>Weekly backlog and hours spent on rework</p>
-            <a class="textlink" href="#contact" data-topic="Hiring and capacity">Discuss this with me <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-          </div>
-          <div class="answer" id="answer-2">
-            <p class="prompt">Why does every decision come to me?</p>
-            <p class="tag">My approach &nbsp; / &nbsp; 02</p>
-            <h3>Hand over one decision.</h3>
-            <p>I’d list the decisions the team sent to the founder last week. For the most frequent low-risk one, I’d name an owner, agree a limit and review a sample of their decisions on Friday.</p>
-            <blockquote><span class="tag">Example</span>A support lead can approve a standard refund within policy. Exceptions still go to the founder.</blockquote>
-            <p class="metric"><span class="tag">What I’d track</span>Time to decide and decisions reversed</p>
-            <a class="textlink" href="#contact" data-topic="Operations leadership">Discuss this with me <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-          </div>
-          <div class="answer" id="answer-3">
-            <p class="prompt">Why are margins shrinking?</p>
-            <p class="tag">My approach &nbsp; / &nbsp; 03</p>
-            <h3>Find the work that costs more than it should.</h3>
-            <p>I’d compare what we expected to spend with actual costs by product or project. I’d start with the biggest gap and trace it back to returns, extra work or higher input costs.</p>
-            <blockquote><span class="tag">Example</span>Two orders bring in the same amount. One needs a second shipment. I’d check the packing step before changing prices.</blockquote>
-            <p class="metric"><span class="tag">What I’d track</span>Contribution per order and repeat costs</p>
-            <a class="textlink" href="#contact" data-topic="Cost and process improvement">Discuss this with me <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-          </div>
-          <div class="answer" id="answer-4">
-            <p class="prompt">Why do new customers drop off?</p>
-            <p class="tag">My approach &nbsp; / &nbsp; 04</p>
-            <h3>Follow the first week.</h3>
-            <p>I’d compare ten customers who got what they came for with ten who left early. I’d watch where the two groups first diverge and test one change at that step.</p>
-            <blockquote><span class="tag">Example</span>If new users stall on a blank dashboard, I’d let them start with a sample project and replace it with their own data.</blockquote>
-            <p class="metric"><span class="tag">What I’d track</span>Share reaching the first useful result in seven days</p>
-            <a class="textlink" href="#contact" data-topic="Product and onboarding">Discuss this with me <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-          </div>
-          <div class="answer" id="answer-5">
-            <p class="prompt">Where would AI help?</p>
-            <p class="tag">My approach &nbsp; / &nbsp; 05</p>
-            <h3>Start with a task we can check.</h3>
-            <p>I’d pick a frequent task with a clear right answer. I’d run AI alongside the team on past examples, count mistakes and time the human review before rolling it out.</p>
-            <blockquote><span class="tag">Example</span>An AI assistant drafts follow-ups from meeting notes and links each one to the original line. A person confirms the owner and due date.</blockquote>
-            <p class="metric"><span class="tag">What I’d track</span>Minutes saved after review and missed actions</p>
-            <a class="textlink" href="#contact" data-topic="AI and automation">Discuss this with me <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="wrap split block" id="experience">
+    <section class="wrap split block ruled" id="experience">
       <div>
         <p class="eyebrow"><i></i>Business results</p>
-        <h2>What changed<span>.</span></h2>
+        <h2>Teams &amp; outcomes<span>.</span></h2>
       </div>
       <div class="wins">
         <article><h3>46% more output</h3>
@@ -211,7 +265,7 @@
 
     <section id="services" class="wrap split block ruled">
       <div>
-        <p class="eyebrow"><i></i>Work with me</p>
+        <p class="eyebrow"><i></i>Leadership roles</p>
         <h2>What I can own<span>.</span></h2>
         <p>I work with founders as an operations leader or take on a specific problem with their team.</p>
         <a class="pill dark out" href="#contact" data-topic="Leadership opportunity">Discuss a role <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
@@ -241,12 +295,11 @@
     </section>
 
     <section id="about" class="wrap block ruled split">
-      <div><p class="eyebrow"><i></i>About me</p><h2>How I work<span>.</span></h2></div>
+      <div><p class="eyebrow"><i></i>About me</p><h2>How I work<span>.</span></h2><div class="byline"><img src="./portfolio/prashanth.png" alt="Prashanth Rapelli" width="68" height="68" loading="lazy"><div>Prashanth Rapelli<small>Hyderabad, India · Remote</small></div></div></div>
       <div class="bio">
         <p>When someone tells me a process is slow, I ask, “Can you show me the last one?”</p>
         <p>If onboarding takes too long, I want to walk through the last customer’s experience with the person who handled it. A report might show a three-day delay. The person doing the work can tell me what they spent those three days waiting for.</p>
         <p>Sometimes a team lead needs the authority to make a decision. Sometimes we need to change the product. I work with the team to test the fix and see whether the next customer has a better experience.</p>
-        <p>I’m based in Hyderabad and work with teams remotely.</p>
         <a class="textlink" href="https://www.linkedin.com/in/prashanthrapelli" target="_blank" rel="me noopener">Connect on LinkedIn <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
       </div>
     </section>
@@ -277,7 +330,7 @@
             <select name="interest" required>
               <option value="" selected disabled>Choose a topic</option>
               <option>Leadership opportunity</option><option>Operations leadership</option>
-              <option>Founder’s office</option><option>Hiring and capacity</option>
+              <option>Founder’s office</option><option>Hiring and capacity</option><option>Network operations</option>
               <option>Cost and process improvement</option><option>Delivery operations</option>
               <option>Product development</option><option>Product and onboarding</option>
               <option>AI and automation</option><option>AI support workflows</option>
