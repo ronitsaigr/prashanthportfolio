@@ -47,3 +47,17 @@ three choices subject to a 15% minimum margin. Test annual demand of ₹8,
 ₹12 and ₹18 crore. The expected decisions are hold, pilot automation and
 hire in stages respectively. The baseline is ₹120 crore revenue and ₹18
 crore operating profit. No figures from the brief belong in the career record.
+
+## Navigation and sharing
+
+The Work link goes to #projects, with keyboard-accessible dialogs and a
+service review at #review. The #brief chart and financial table share the
+same computed operating margins. The chart spans 13.5–16%, with 15% at
+60% of the scale. The contact form selects a topic from the relevant case
+and preserves edited messages. Mock FormSubmit for any submission tests.
+
+The downloadable profile is a print rendering of index.html. After career
+edits, use Chromium with A4, CSS page size preferred, background graphics
+on, headers and footers off, print scale 100%, and save the profile to
+public/downloads/Prashanth_Rapelli_Executive_Profile.pdf. Verify the page
+count, links and preview. The social preview is public/preview.jpg.

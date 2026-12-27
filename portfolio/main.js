@@ -16,13 +16,14 @@ const nav=document.querySelector('#nav')
 function setMenu(open){
   menu.setAttribute('aria-expanded',String(open))
   nav.classList.toggle('open',open)
+  menu.setAttribute('aria-label',open?'Close menu':'Menu')
 }
 menu.addEventListener('click',()=>{
   setMenu(!nav.classList.contains('open'))
   if(nav.classList.contains('open')) nav.querySelector('a').focus({preventScroll:true})
 })
-document.addEventListener('click',event=>{if(!menu.contains(event.target)) setMenu(false)})
-document.addEventListener('focusin',event=>{if(!event.target.closest('.bar')) setMenu(false)})
+document.addEventListener('click',event=>{if(nav.classList.contains('open') && !menu.contains(event.target)) setMenu(false)})
+document.addEventListener('focusin',event=>{if(nav.classList.contains('open') && !nav.contains(event.target) && !menu.contains(event.target)) setMenu(false)})
 document.addEventListener('keydown',event=>{
   if(event.key==='Escape' && nav.classList.contains('open')){
     setMenu(false)
@@ -70,11 +71,12 @@ function syncProject(){
   } else if (article && (legacy[location.hash] || !article.closest('#stories'))) {
     if (article.matches('details')) article.open=true
     if(location.hash==='#contact') document.querySelector('#contact').focus({preventScroll:true})
-    if(!wasOpen || !['#projects','#experience'].includes(hash)) article.scrollIntoView()
+    // The browser restores the exact reading position when returning from a project.
+    if(!wasOpen || hash==='#contact') article.scrollIntoView()
   }
 }
 function closeProject(){
-  const trigger=document.querySelector('a.card[href="#'+content.firstElementChild.dataset.slug+'"]')
+  const trigger=document.querySelector('#projects a.card[href="#'+content.firstElementChild.dataset.slug+'"]')
   if(history.state?.project===location.hash) {
     history.back()
     return
@@ -112,8 +114,8 @@ for(const link of document.querySelectorAll('[data-topic]')){
     const message=form.elements.message
     if(!message.value.trim() || message.value===draft){
       const question=link.closest('.scenario')?.querySelector('h3')?.textContent
-      draft=question ? question+'\n\nHere’s what’s happening on our team.\n' :
-        project ? 'I’d like to discuss a project similar to '+project+'.\n\n' : ''
+      draft=question ? 'I’d like to discuss your case on “'+question+'”\n\n' :
+        project ? 'I’d like to discuss “'+project+'” with you.\n\n' : ''
       message.value=draft
     }
   })
@@ -124,18 +126,41 @@ if(new URLSearchParams(location.search).get('sent')==='1'){
 }
 syncProject()
 
+const copy=document.querySelector('.copy-email')
+const feedback=document.querySelector('.copy-result')
+let dismiss
+copy.addEventListener('click',async()=>{
+  const address=document.querySelector('.email-line a')
+  clearTimeout(dismiss)
+  try{
+    await navigator.clipboard.writeText(address.textContent.trim())
+    feedback.textContent='Email copied'
+  }catch{
+    const range=document.createRange()
+    range.selectNodeContents(address)
+    const selection=getSelection()
+    selection.removeAllRanges()
+    selection.addRange(range)
+    feedback.textContent='Email selected. Copy it from the page.'
+  }
+  dismiss=setTimeout(()=>{feedback.textContent=''},3200)
+})
+
+matchMedia('(min-width:986px)').addEventListener('change',()=>setMenu(false))
 const links=Array.from(nav.querySelectorAll('a'))
 const sections=links.map(a=>document.querySelector(a.hash))
 function highlight(){
   let i=-1
   sections.forEach((section,index)=>{if(section.getBoundingClientRect().top<=innerHeight*.28) i=index})
-  const end=document.querySelector('#contact').getBoundingClientRect().top<=innerHeight*.28
+  const end=document.querySelector('#contact').getBoundingClientRect().top<=innerHeight*.28 ||
+    scrollY+innerHeight>=document.documentElement.scrollHeight-2
   links.forEach((link,k)=>{
     if(k===i && !end) link.setAttribute('aria-current','location')
     else link.removeAttribute('aria-current')
   })
 }
 let pending=false
+window.addEventListener('resize',highlight)
 window.addEventListener('scroll',()=>{
   if(pending) return
   pending=true
