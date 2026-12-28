@@ -14,11 +14,11 @@ The #founders cases are fictional business simulations. The links in each
 case credit the method only. Inputs, thresholds and results are illustrative.
 The calculations run locally in portfolio/scenarios.js.
 
-* #dispatch defaults to ₹18.84 lakh net monthly savings and 4.8% late.
+* #dispatch defaults to ₹1.884M net monthly savings and 4.8% late.
   Set additional delays to 3 and check that the decision changes to hold.
 * #adoption defaults to 1,080 additional active teams at day 30. Reducing
   activation lift to four points puts the pilot over budget.
-* #automation defaults to ₹17.73 lakh in monthly cost equivalents. At 55%
+* #automation defaults to ₹1.773M in monthly cost equivalents. At 55%
   lasting resolution the recommendation switches to drafts only.
 * Check the reset button, the model explanation, the 90-day plan and the
   enquiry topic for each example. With scripts disabled all cases should remain readable.
@@ -42,11 +42,11 @@ closing backlog becomes next week's opening count. Never put client data here.
 The live page uses portfolio/bridge.svg for its hero and public/preview.jpg
 for link previews. Print the leadership record from #experience to get a
 one-page profile. The CEO brief at #brief is a hypothetical allocation of
-up to ₹3.6 crore. portfolio/brief.js compares annual operating profit for
-three choices subject to a 15% minimum margin. Test annual demand of ₹8,
-₹12 and ₹18 crore. The expected decisions are hold, pilot automation and
-hire in stages respectively. The baseline is ₹120 crore revenue and ₹18
-crore operating profit. No figures from the brief belong in the career record.
+up to ₹36M. portfolio/brief.js compares annual operating profit for
+three choices subject to a 15% minimum margin. Test annual demand of ₹80M,
+₹120M and ₹180M. The expected decisions are hold, pilot automation and
+hire in stages respectively. The baseline is ₹1.2 billion revenue and ₹180M
+ operating profit. No figures from the brief belong in the career record.
 
 ## Navigation and sharing
 
@@ -61,3 +61,15 @@ edits, use Chromium with A4, CSS page size preferred, background graphics
 on, headers and footers off, print scale 100%, and save the profile to
 public/downloads/Prashanth_Rapelli_Executive_Profile.pdf. Verify the page
 count, links and preview. The social preview is public/preview.jpg.
+
+## Working scorecard and independent analysis
+
+Run `node tests/scorecard.test.mjs`. This checks all 524,288 missing-data
+patterns for #evidence. Try both incomplete samples, verify the score is
+pending and check the CSV contains all 19 measures including the open row.
+The sample is synthetic. No employee records are included.
+
+The #analysis toggle evaluates the incremental orders or monthly users
+at either quarter's outcome per unit, then assigns the residual to the
+rate change. Both views must sum to $512M and 14.4M respectively.
+Source links to the two companies' public disclosures are in index.html.

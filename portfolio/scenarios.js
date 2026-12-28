@@ -1,7 +1,7 @@
 // Each function returns a monthly model. A is reach and B is a quality or activation assumption.
-const count=n=>Math.round(n).toLocaleString('en-IN')
+const count=n=>Math.round(n).toLocaleString('en-US')
 const money=n=> (n<0?'−':'')+'₹'+count(Math.abs(n))
-const lakh=n=>Math.abs(n)>=100000 ? (n<0?'−':'')+'₹'+(Math.abs(n)/100000).toFixed(2)+' lakh' : money(n)
+const compactINR=n=>Math.abs(n)>=100000 ? (n<0?'−':'')+'₹'+(Math.abs(n)/1000000).toFixed(3)+'M' : money(n)
 const models={
   dispatch(a,b){
     const paired=1200000*a/100, extra=paired*b/100
@@ -11,7 +11,7 @@ const models={
       late>5 ? ['Hold the rollout.', 'Late deliveries reach '+late.toFixed(2)+'%. I’d cut pairing or exclude slow routes to get back under the 5% limit.'] :
       value<=0 ? ['Stay with single trips.','Credits and programme costs use up the route savings. I’d look at denser zones first.'] :
       ['Test one region first.', 'We save money and stay within the 5% late limit. I’d check each neighbourhood before expanding.']
-    return {value,main:lakh(value),metrics:[late.toFixed(2)+'% late',count(extra)],decision}
+    return {value,main:compactINR(value),metrics:[late.toFixed(2)+'% late',count(extra)],decision}
   },
   adoption(a,b){
     const activated=50000*a*b/10000
@@ -29,7 +29,7 @@ const models={
       b<60 ? ['Keep AI in draft mode.', 'Fewer than 60% of requests stay resolved. I’d inspect repeat contacts before exposing more customers to AI.'] :
       value<=0 ? ['Hold the investment.', 'The time saved doesn’t cover the programme. I’d renegotiate the fixed cost before expanding.'] :
       ['Pilot low-risk requests.', 'The model clears the 60% quality floor and covers the programme cost. I’d start with order status and audit replies.']
-    return {value,main:lakh(value),metrics:[count(solved),count(handoffs)],decision}
+    return {value,main:compactINR(value),metrics:[count(solved),count(handoffs)],decision}
   }
 }
 const cases=[...document.querySelectorAll('.scenario')]
@@ -86,7 +86,7 @@ for(const panel of cases){
     const span=hi-lo||1
     const zero=100*-lo/span
     plot.style.setProperty('--zero',zero+'%')
-    const format=panel.id==='adoption'?count:lakh
+    const format=panel.id==='adoption'?count:compactINR
     plot.dataset.high=format(hi)
     plot.dataset.low=format(lo)
     bars.forEach((track,i)=>{
