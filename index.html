@@ -3,33 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f7f1">
+  <meta name="theme-color" content="#fcfdfb">
   <script>
     try {
       const saved=localStorage.getItem('pr-theme')
       document.documentElement.dataset.theme=saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
     } catch {}
   </script>
-  <title>Prashanth Rapelli — VP, Systems &amp; Operations</title>
-  <meta name="description" content="Prashanth Rapelli leads operations, builds software and works with founders. Explore OrgManager, a working performance review and two independent analyses of global businesses.">
+  <title>Prashanth Rapelli — VP of Delivery</title>
+  <meta name="description" content="I’m Prashanth Rapelli, VP of Delivery. I’ve spent 11 years in operations across manufacturing, education and digital services. See the business systems and automation I’ve built.">
   <link rel="canonical" href="https://prashanthrapelli.online/">
   <link rel="icon" type="image/svg+xml" href="./portfolio/mark.svg">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Prashanth Rapelli — VP, Systems &amp; Operations">
-  <meta property="og:description" content="I led 60+ people across five functions. Then I built the software I wanted when I was running those teams.">
+  <meta property="og:title" content="Prashanth Rapelli — VP of Delivery">
+  <meta property="og:description" content="I’m VP of Delivery. I’ve run operations in manufacturing, education and digital services. I also build the tools my teams use.">
   <meta property="og:url" content="https://prashanthrapelli.online/">
   <meta property="og:image" content="https://prashanthrapelli.online/public/preview.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Prashanth Rapelli — VP, Systems and Operations">
+  <meta property="og:image:alt" content="Prashanth Rapelli — VP of Delivery">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="./portfolio/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./portfolio/style.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Prashanth Rapelli","url":"https://prashanthrapelli.online/","sameAs":["https://www.linkedin.com/in/prashanthrapelli","https://github.com/ronitsaigr"],"jobTitle":"VP, Systems & Operations","knowsAbout":["Business planning","Organisational design","Service delivery","Program management","Operational excellence","Business operations","Team leadership","Product development","Workflow automation","Artificial intelligence","Process improvement"]}
+  {"@context":"https://schema.org","@type":"Person","name":"Prashanth Rapelli","url":"https://prashanthrapelli.online/","sameAs":["https://www.linkedin.com/in/prashanthrapelli","https://github.com/ronitsaigr"],"jobTitle":"Vice President, Delivery","knowsAbout":["Business planning","Organisational design","Service delivery","Program management","Operational excellence","Business operations","Team leadership","Product development","Workflow automation","Artificial intelligence","Process improvement"]}
   </script>
   <noscript><style>
-    .theme,.menu,.switches,.case-selector,.simulator,.lab-hint,.scope,.files,.settings,#print,.copy-email,.proof-options,#check-csv,.proof-panel details{display:none!important}#founders .scenario+.scenario{border-top:1px solid var(--line);margin-top:38px;padding-top:38px}
+    .theme,.menu,.switches,.case-selector,.simulator,.lab-hint,.scope,.files,.settings,#print,.copy-email,.proof-options,#check-csv,.proof-panel details,.collection-slider{display:none!important}#founders .scenario+.scenario{border-top:1px solid var(--line);margin-top:38px;padding-top:38px}
     @media(max-width:985px){
       body .mast{position:relative}body .bar{height:auto;padding-block:14px;grid-template-columns:1fr auto}
       #nav{display:flex;flex-wrap:wrap;position:static;padding:10px 0 0;grid-row:2;grid-column:1/-1;box-shadow:none;justify-content:space-between;border:0;gap:8px}
@@ -40,6 +40,7 @@
   <script type="module" src="./portfolio/scenarios.js"></script>
   <script type="module" src="./portfolio/main.js"></script>
   <script type="module" src="./portfolio/brief.js"></script>
+  <script type="module" src="./portfolio/budget.js"></script>
   <script type="module" src="./portfolio/evidence.js"></script>
 </head>
 <body id="top">
@@ -55,8 +56,8 @@
     <div class="wrap bar">
       <a class="brand" href="#top" aria-label="Prashanth Rapelli home"><span aria-hidden="true">PR<span>.</span></span></a>
       <nav id="nav" aria-label="Main navigation">
-        <a href="#experience">Leadership</a>
-        <a href="#projects">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
         <a href="#analysis">Analysis</a>
         <a href="#brief">CEO brief</a>
         <a href="#founders">Simulations</a>
@@ -76,68 +77,75 @@
     <section class="hero" aria-labelledby="name">
       <div class="wrap">
         <div class="intro">
-          <p class="eyebrow"><i></i>Vice President, Systems &amp; Operations</p>
+          <p class="eyebrow"><i></i>Business systems, operations &amp; AI automation</p>
           <h1 id="name">Prashanth <br>Rapelli<span>.</span></h1>
-          <p class="lead">I led 60+ people across five functions. Then I built OrgManager, the software I wanted when I was running those teams.</p>
+          <p class="lead">I’m VP of Delivery. In 11 years, I’ve run factory operations, managed a P&amp;L in education and led digital services teams. I also build the tools my teams use to track commitments and reconcile payments.</p>
           <div class="actions">
-            <a class="pill dark" href="#experience">My track record <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
-            <a class="textlink" href="#evidence">Try my scorecard <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+            <a class="pill dark" href="#experience">My experience <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+            <a class="textlink" href="#projects">What I’ve built <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
           </div>
         </div>
       </div>
       <img class="bridge" src="./portfolio/bridge.svg" fetchpriority="high" width="820" height="660" alt="">
     </section>
     <div class="scale band">
-      <dl class="wrap">
-        <div><dt>10+</dt><dd>Years in <br>business operations</dd></div>
-        <div><dt>₹60M</dt><dd>Monthly revenue <br>my team supported</dd></div>
-        <div><dt>400K+</dt><dd>YouTube subscribers <br>up from 27K</dd></div>
-      </dl>
+      <div class="wrap decisions" role="group" aria-label="Explore three decisions">
+        <a class="card" href="#delivery"><span>Client delivery</span>What did we promise?<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        <a class="card" href="#budget"><span>Profit &amp; loss</span>Where would I invest?<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        <a href="#evidence"><span>Performance</span>Where did the delay start?<svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+      </div>
     </div>
     <section class="wrap block" id="experience">
-      <p class="eyebrow"><i></i>Leadership record</p>
+      <p class="eyebrow"><i></i>Selected experience</p>
       <div class="record-head"><h2>What I’ve led</h2>
         <a class="pill profile" download="Prashanth_Rapelli_Executive_Profile.pdf" href="./public/downloads/Prashanth_Rapelli_Executive_Profile.pdf">Executive profile <span>PDF</span> <svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
       </div>
       <div class="record">
         <article>
-          <header><p class="tag">2026 — Present</p><h3>VP, Systems &amp; Operations</h3><p>Client services</p></header>
-          <div><h4>Making every client promise traceable</h4>
-          <p>An assignment appeared on a strategist’s task list but was missing from the client’s delivery plan. One team could finish every task on its list and still miss a commitment.</p>
-          <p>I led the rollout of a system where each deliverable has <strong>one ID from brief to approval.</strong> Engineering connected both views so a change in either updates the other. I took final responsibility for release quality and asked each lead to document what their clients would accept.</p>
-          <a class="card textlink" href="#delivery">Follow a deliverable <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></div>
+          <header><p class="tag">Nov 2026 — Present</p><h3>Vice President, Delivery</h3><p>Digital services · Remote</p></header>
+          <div><h4>Before a client renews, I go back to the contract.</h4>
+          <p>I lead strategy, production and publishing. The CEO, COO and I compare what we promised with what we delivered. We decide what needs to change before the next cycle.</p>
+          <p>I led the move from Asana to our own platform. I worked with engineering to connect each commitment to the person handling it. I also introduced a final check against each client’s guidelines before we publish.</p>
+          <a class="card textlink" href="#delivery">See how I track a commitment <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></div>
         </article>
         <article>
-          <header><p class="tag">2024 — 2026</p><h3>Senior Business Manager</h3><p>Education products</p></header>
-          <div><h4>From a screen to a student’s desk</h4>
-          <p>I helped grow our YouTube channel from <strong>27,000 to over 400,000 subscribers.</strong> I also took Powerguides, a printed study guide, from concept to launch. I set the price, coordinated suppliers and managed fulfilment. Students bought <strong>900 copies in three months.</strong></p>
-          <p>For our digital products, I connected payment confirmations to onboarding. That let the team check who had paid and was still waiting for access.</p></div>
+          <header><p class="tag">Sep 2024 — Jun 2026</p><h3>Senior Business Manager</h3><p>Education products · Bengaluru</p></header>
+          <div><h4>I owned the P&amp;L for our education programs.</h4>
+          <p>I set prices, planned staffing and managed the marketing budget. The CEO and I compared fees collected with the cost of each enrolment to decide which channels to fund.</p>
+          <p>I connected our CRM, WhatsApp and Razorpay through n8n to automate assignments and track payments. I also launched a line of printed study guides, from pricing and content to printing and distribution.</p>
+          <a class="card textlink" href="#budget">Try a budget decision <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></div>
         </article>
         <article>
-          <header><p class="tag">2021 — 2024</p><h3>Associate General Manager</h3><p>Business operations</p></header>
-          <div><h4>Five functions, one staffing decision</h4>
-          <p>I led <strong>60+ people</strong> supporting about <strong>₹60 million in monthly revenue.</strong> I brought demand forecasts, customer requests, payment records and team workloads into one review.</p>
-          <p>When a queue grew, managers could see whether to move people, fix a handoff or chase a missing payment record. Each problem needed a different response.</p></div>
+          <header><p class="tag">Oct 2021 — Sep 2024</p><h3>Associate General Manager</h3><p>Business operations · Bengaluru</p></header>
+          <div><h4>I planned staffing around enrolment forecasts.</h4>
+          <p>I started in international admissions for the US, UK and Australia. I went on to lead teams across marketing, CRM, admissions and student support.</p>
+          <p>I changed how we assigned follow-ups and built dashboards so managers could see stalled applications, fees collected and payments still due.</p></div>
         </article>
         <article>
-          <header><p class="tag">2017 — 2021</p><h3>Assistant Manager</h3><p>Production operations</p></header>
-          <div><h4>Where I learned to plan for constraints</h4>
-          <p>In a production unit with <strong>120+ employees</strong>, I planned staffing and schedules, monitored costs and prepared inputs for the profit and loss statement. A plan had to work on the floor, with the people available that day.</p></div>
+          <header><p class="tag">Aug 2017 — Sep 2021</p><h3>Assistant Manager, Operations</h3><p>Manufacturing · Surat</p></header>
+          <div><h4>I ran factory operations, shift by shift.</h4>
+          <p>I planned shifts, coordinated suppliers and managed costs and quality. I introduced a daily report on output, cost and defects. When a shift fell behind, my supervisors and I could decide where to move people that day.</p></div>
+        </article>
+        <article>
+          <header><p class="tag">Oct 2015 — Aug 2017</p><h3>Marketing Executive</h3><p>Telecom · Mumbai</p></header>
+          <div><h4>I helped connect new homes to the internet.</h4>
+          <p>I ran local campaigns in Mumbai and coordinated installations with our service team.</p></div>
         </article>
       </div>
+      <div class="profile-skills"><b>What I’ve built</b> &nbsp; <a href="https://prashanthrapelli.online/#orgmanager">OrgManager</a>, a <a href="https://prashanthrapelli.online/#evidence">performance scorecard</a> and an <a href="https://prashanthrapelli.online/#support">AI support prototype</a><br><b>Systems I use</b> &nbsp; n8n, Meritto CRM, WhatsApp Business API, Razorpay, Sheets, Excel and GA4<br><b>Education</b> &nbsp; Postgraduate Diploma in Computer Science<br><b>Languages</b> &nbsp; English, Telugu, Hindi, Kannada, Gujarati and Marathi</div>
       <div class="execprint"><button type="button" class="textlink" id="print">Print profile</button></div>
     </section>
 
     <section class="wrap block" id="projects">
       <p class="eyebrow"><i></i>Selected work</p>
-      <h2>What I build when I see a gap</h2>
+      <h2>What I’ve built</h2>
       <article id="evidence" class="evidence">
         <div class="feature-copy">
           <p class="tag">Performance management · working prototype</p>
-          <h3>The score I wouldn’t publish</h3>
-          <p>Suppose a manager gives someone four out of five for handling a difficult client. There’s no example attached. Should the score count?</p>
-          <p>I built a review around <strong>19 measures across eight areas.</strong> Eleven come from work records. Eight require a manager to explain their judgment. A missing example holds the result open. Giving it a zero would penalise the person for the manager’s omission.</p>
-          <p>Select “Missing note” to see what happens when the manager leaves out the example.</p>
+          <h3>A late script shouldn’t count against the editor.</h3>
+          <p>If a script arrives a day late and the editor turns it around on time, the client still sees a delay. I want the review to show where it started.</p>
+          <p>I’m designing a performance system around that distinction. My prototype uses <strong>19 measures across eight areas.</strong> Eleven come from work records. The other eight need a manager’s rating and an example.</p>
+          <p>Try “Missing note”. If a manager leaves out the evidence, I hold the score until they supply it. The employee shouldn’t lose points for that.</p>
         </div>
         <div class="proof-panel">
           <p class="tag">Interactive example · fictional records</p>
@@ -162,21 +170,21 @@
       <div class="portfolio-grid">
         <a class="card project" href="#delivery">
           <div class="plate"><img src="./portfolio/harbour.svg" width="480" height="225" loading="lazy" alt=""></div>
-          <span class="tag">Team rollout</span>
+          <span class="tag">Delivery operations</span>
           <h3>Client delivery <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3>
-          <p>A task disappears from the client plan. Follow the fix through writing, editing and approval.</p>
+          <p>I connected client commitments to the tasks my team sees. Follow one video from script to approval.</p>
         </a>
         <a class="card project" href="#orgmanager">
           <div class="plate"><img src="./portfolio/skyline.svg" width="480" height="225" loading="lazy" alt=""></div>
-          <span class="tag">Founder · product MVP</span>
+          <span class="tag">Product prototype</span>
           <h3>OrgManager <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3>
-          <p>I designed and launched a multi-tenant web app. Explore the project, reporting and AI review screens.</p>
+          <p>I built a prototype so a manager could open a customer record and see what’s pending, who owns it and when it’s due.</p>
         </a>
         <a class="card project" href="#support">
           <div class="plate"><img src="./portfolio/beacon.svg" width="480" height="225" loading="lazy" alt=""></div>
           <span class="tag">AI prototype</span>
           <h3>Support automation <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3>
-          <p>Try the same cancellation request against three order histories. Only a person can send the reply.</p>
+          <p>I designed a support assistant that checks the order before drafting a reply. A specialist decides what to send.</p>
         </a>
       </div>
     <details id="review" class="appendix"><summary>Weekly operations review <small>Interactive dashboard · sample data and SQL</small></summary>
@@ -219,8 +227,8 @@
     </section>
     <section class="wrap block" id="analysis">
       <p class="eyebrow"><i></i>Independent analysis · Q3 2025 to Q3 2026</p>
-      <h2>What actually drove growth?</h2>
-      <p class="dek">I took two public filings and asked the same question. How much growth came from reaching more people or handling more orders, and how much came from getting more out of each one?</p>
+      <h2>How I read growth numbers</h2>
+      <p class="dek">I used two public filings to separate growth in volume from growth in profit per order or daily engagement. Switch the year below to see when that choice changes the answer.</p>
       <div class="breakdown">
         <div class="base-switch">
           <p>Which year’s rates should we use to value extra volume?</p>
@@ -425,14 +433,19 @@
     <section id="about" class="wrap block split">
       <div>
         <p class="eyebrow"><i></i>About me</p>
-        <h2>Working with founders</h2>
+        <h2>How I work</h2>
         <div class="byline"><img width="86" height="86" src="./portfolio/prashanth.png" alt="Prashanth Rapelli" loading="lazy"><div>Prashanth Rapelli<small>Hyderabad, India</small></div></div>
       </div>
       <div class="bio" id="services">
         <p>“Show me the last time it happened.”</p>
-        <p>That’s what I ask when a founder tells me a process is broken. I want to sit with the person who had to work around it. Often they already know the fix. What they need is someone who can make the decision across departments.</p>
-        <p>I’ve planned production shifts, shipped a physical product and written software. I still enjoy the moment a team shows me the spreadsheet they keep on the side. It’s usually the best brief I’ll get.</p>
-        <p>I speak English, Hindi, Telugu, Gujarati, Marathi and Kannada. I’m based in Hyderabad, India, and work with distributed teams across time zones.</p>
+        <p>When a founder tells me something keeps going wrong, I ask the person doing the work to walk me through the last case. The spreadsheet they keep on the side is usually the best brief I’ll get.</p>
+        <p>I build custom GPTs for research, content planning and business analysis. I give each one the instructions and reference material I’d use for the job.</p>
+        <dl class="background">
+          <div><dt>Automation</dt><dd>n8n, Meritto CRM, WhatsApp Business API and Razorpay webhooks</dd></div>
+          <div><dt>Reporting</dt><dd>Google Sheets, Excel, Google Analytics 4 and YouTube Analytics</dd></div>
+          <div><dt>Education</dt><dd>Postgraduate Diploma in Computer Science<br>Advanced Diploma in Hardware &amp; Networking<br>Full Stack Web Development</dd></div>
+          <div><dt>Languages</dt><dd>I speak English, Telugu, Hindi, Kannada, Gujarati and Marathi.</dd></div>
+        </dl>
         <a class="textlink" href="https://www.linkedin.com/in/prashanthrapelli" target="_blank" rel="me noopener">Connect on LinkedIn <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
       </div>
     </section>
@@ -440,7 +453,7 @@
       <div class="wrap block split">
         <div>
           <p class="eyebrow"><i></i>Contact</p><h2>Let’s talk<span>.</span></h2>
-          <p>I’m open to VP and Head of Operations roles with remote teams worldwide, or hybrid teams in Bengaluru. Tell me one decision your team keeps bringing back to you. Let’s start there.</p>
+          <p>I’m based in Hyderabad and open to leadership roles in delivery, business operations and automation. I work remotely with teams worldwide and can work hybrid in Bengaluru.</p>
           <div class="email-line"><a class="textlink" href="mailto:prashanthasai.rapelli@gmail.com">prashanthasai.rapelli@gmail.com <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
           <button type="button" class="copy-email" aria-label="Copy email address" title="Copy email address"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button><span role="status" class="copy-result"></span></div>
           <div class="links"><a class="web-only-print" href="https://prashanthrapelli.online/">prashanthrapelli.online</a>
@@ -483,18 +496,51 @@
 
   <dialog id="case" aria-labelledby="case-title">
     <div class="case-head">
-      <span class="eyebrow"><i></i>Implementation notes</span>
+      <span class="eyebrow"><i></i>Project notes</span>
       <button aria-label="Close project" autofocus><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
     </div>
     <div id="case-content"></div>
   </dialog>
   <div id="stories">
+    <article id="budget">
+      <h2>Which channel gets the next rupee?</h2>
+      <p class="tag">P&amp;L decision · illustrative figures</p>
+      <p>When I ran education programs, the CEO and I compared the cost of enrolment with the fees we actually collected. Here’s why I look at both.</p>
+      <div class="demo funding">
+        <p class="tag">Two channels · first 30 days</p>
+        <p>Each channel costs ₹300,000. The fee is ₹5,000 per student and delivery costs ₹1,000 per student. Move the slider to change how much of the billed amount A collects.</p>
+        <div class="collection-slider">
+          <label for="collection">Fees collected by A <strong id="rate">65%</strong></label>
+          <input type="range" min="40" max="100" step="1" id="collection" value="65" aria-valuetext="65%">
+        </div>
+        <table>
+          <caption>First-month cash comparison in rupees</caption>
+          <thead><tr><th scope="col">Measure</th><th scope="col">A</th><th scope="col">B</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Enrolments</th><td>200</td><td>160</td></tr>
+            <tr><th scope="row">Cost per enrolment</th><td>1,500</td><td>1,875</td></tr>
+            <tr><th scope="row">Collection rate</th><td id="share-a">65%</td><td>90%</td></tr>
+            <tr><th scope="row">Cash collected</th><td id="fees-a">650,000</td><td>720,000</td></tr>
+            <tr><th scope="row">Delivery costs</th><td>200,000</td><td>160,000</td></tr>
+            <tr><th scope="row">Cash left</th><td id="left-a">150,000</td><td>260,000</td></tr>
+          </tbody>
+        </table>
+        <div aria-live="polite" aria-atomic="true"><strong id="funding-result">B leaves ₹110,000 more.</strong>
+          <p id="funding-note">I’d test more spend on B. A brings in more students, but leaves us less cash in the first month.</p>
+        </div>
+      </div>
+      <h3>Where I’d change my mind</h3>
+      <p>At 76% collection, both channels leave ₹260,000 after marketing and delivery costs. Above that, A pulls ahead. This measures cash before overhead, tax and refunds.</p>
+      <h3>Before committing the budget</h3>
+      <p>I’d check whether A’s students are paying in instalments. If the gap closes by day 90, moving the whole budget after 30 days could cost us a good channel. I’d also check if we can teach the extra students without opening another class.</p>
+      <div class="actions"><a class="pill dark out" href="#contact" data-topic="Business operations">Discuss this decision <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></div>
+    </article>
     <article id="delivery">
       <h2>Client delivery and quality control</h2>
-      <p class="tag">VP, Systems &amp; Operations / Rollout</p>
+      <p class="tag">VP of Delivery · platform rollout</p>
       <p>A strategist could see a piece of work on their own list. The person checking the client’s deliverables couldn’t. Both were looking at the same assignment and getting different answers.</p>
       <h3>One assignment, two views</h3>
-      <p>I worked with engineering to connect the client plan and each person’s task list. An assignment added on either side appears in both views. We also put contract timelines in the portal so the team could check delivery against the agreement.</p>
+      <p>I led the move from Asana to an internal platform. I worked with engineering to connect the client plan and each person’s task list. An assignment added on either side appears in both views. We also put contract timelines in the portal so the team could check delivery against the agreement.</p>
       <h3>Getting the team onto the system</h3>
       <p>I ran the rollout and training. We gave each deliverable a short ID so a script, an edit and a review could all point back to the right piece of work.</p>
       <div class="demo">
@@ -515,15 +561,15 @@
       <p>I took final sign-off while we documented each client’s standards. Keeping every approval with me would make my calendar the team’s production limit.</p>
       <p>Here’s how I’d hand it back. A lead and I would independently judge the same ten pieces, including work we’d previously sent back. If we agree on every release decision, the lead takes routine approvals. I’d audit a sample each week and keep exceptions, like a new claim or a change in client policy, with me.</p>
       <h3>What I’d measure next</h3>
-      <p>I’d compare the four weeks before rollout with the four weeks after. For each week I’d track deliveries completed by the agreed date, time spent in approval and the share of items returned for edits. I’d also check how often the team still needed a separate tracker.</p>
+      <p>I’d compare four weeks on either side of rollout. I’d track on-time delivery, time in approval and rework. Then I’d ask who still needs a separate tracker and why.</p>
       <div class="actions"><a class="pill dark out" href="#contact" data-topic="Business operations">Discuss delivery <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></div>
     </article>
     <article id="orgmanager">
       <h2>OrgManager</h2>
-      <p class="tag">Founder &amp; product builder</p>
+      <p class="tag">Business systems · prototype</p>
       <p>I wanted to open a project and see which decision was holding it up, who could make it and what they needed from me. That became the starting point for OrgManager.</p>
-      <h3>From operator to founder</h3>
-      <p>I mapped the handoffs, designed the product and released the first web version. It brings customer records, projects, people, automation and reporting into one place. Each organisation can create its own workspace, invite a team and assign permissions.</p>
+      <h3>What I built</h3>
+      <p>I mapped how work moves between teams and built a web prototype. It brings customer records, projects, people, automation and reporting into one place. Each organisation can create its own workspace, invite a team and assign permissions.</p>
       <h3>What makes this hard</h3>
       <p>A project lead needs the whole delivery plan. Someone doing the work needs their next assignment. The owner needs to know where to intervene. I designed different views of the same work for each of them.</p>
       <h3>My test for adoption</h3>

@@ -3,7 +3,7 @@ const toggle=document.querySelector('.theme')
 function setTheme(dark) {
   root.dataset.theme=dark ? 'dark' : 'light'
   toggle.setAttribute('aria-pressed',String(dark))
-  document.querySelector('meta[name=theme-color]').content=dark ? '#0e2234' : '#f8f7f1'
+  document.querySelector('meta[name=theme-color]').content=dark ? '#10272e' : '#fcfdfb'
 }
 setTheme(root.dataset.theme==='dark')
 toggle.addEventListener('click',()=>{
@@ -76,7 +76,8 @@ function syncProject(){
   }
 }
 function closeProject(){
-  const trigger=document.querySelector('#projects a.card[href="#'+content.firstElementChild.dataset.slug+'"]')
+  const selector='a.card[href="#'+content.firstElementChild.dataset.slug+'"]'
+  const trigger=document.querySelector('#projects '+selector) || document.querySelector('#experience '+selector)
   if(history.state?.project===location.hash) {
     history.back()
     return

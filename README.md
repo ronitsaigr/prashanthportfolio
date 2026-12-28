@@ -29,7 +29,7 @@ The calculations run locally in portfolio/scenarios.js.
 
 ## Hiring portfolio
 
-The #experience section shows reported results and the scope of each role.
+The #experience section shows selected roles and their responsibilities.
 The #review project is an independent sample, with 12 synthetic aggregate
 records in portfolio/review.js. Its charts and CSV/SQLite exports use the same
 rows. To reproduce, run the downloaded query in SQLite 3.25 or later. Week 4
@@ -50,7 +50,7 @@ hire in stages respectively. The baseline is ₹1.2 billion revenue and ₹180M
 
 ## Navigation and sharing
 
-The Work link goes to #projects, with keyboard-accessible dialogs and a
+The Projects link goes to #projects, with keyboard-accessible dialogs and a
 service review at #review. The #brief chart and financial table share the
 same computed operating margins. The chart spans 13.5–16%, with 15% at
 60% of the scale. The contact form selects a topic from the relevant case
@@ -73,3 +73,16 @@ The #analysis toggle evaluates the incremental orders or monthly users
 at either quarter's outcome per unit, then assigns the residual to the
 rate change. Both views must sum to $512M and 14.4M respectively.
 Source links to the two companies' public disclosures are in index.html.
+
+## Budget example and public profile
+
+The #budget dialog illustrates a decision made on first-month collections.
+It uses fictional cohorts. After marketing and delivery costs, A leaves
+₹150,000 at 65% collection and ties B at ₹260,000 at 76%. At 77%, A
+leaves ₹10,000 more. Check the slider by keyboard and on mobile. These
+are cash comparisons before overhead, refunds and taxes.
+
+The public profile is a short, first-person selection of roles and work
+samples. Exclude employer data, client counts and personal phone numbers.
+Refresh both Prashanth_Rapelli_Executive_Profile.pdf and the legacy
+Prashanth_Rapelli_Resume.pdf link with the same public print export.
