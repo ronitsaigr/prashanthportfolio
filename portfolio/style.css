@@ -1019,3 +1019,37 @@ input::placeholder,textarea::placeholder{opacity:1;color:#b9c8d4}
  .funding table :is(th,td){font-size:inherit}
  .funding table th:first-child{max-width:10ch}
 }
+
+/* Interactive work samples */
+@media screen {
+ .role-links{display:flex;flex-wrap:wrap;column-gap:26px}
+ #workflows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border-block:1px solid var(--line);margin-bottom:clamp(44px,5vw,78px)}
+ .workflow{display:block;background:var(--paper);padding:clamp(23px,2.4vw,38px);transition:background-color .2s}
+ .workflow:is(:hover,:focus-visible){background:var(--tint)}
+ .workflow:focus-visible{outline-offset:-3px}
+ .workflow h3{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:clamp(21px,1.8vw,28px);letter-spacing:-.036em;line-height:1.2;margin:9px 0}
+ .workflow .icon{width:21px;height:21px;color:var(--deep);flex:none}
+ .workflow p{color:var(--muted);line-height:1.55;text-wrap:pretty;max-width:54ch}
+}
+@media screen and (max-width:700px){
+ #workflows{grid-template-columns:1fr}
+ .workflow{padding:22px 0}
+ .workflow .tag{font-size:10px;letter-spacing:.09em}
+ .workflow p{font-size:15px}
+}
+@media screen{
+ .job-city::before{content:"· "}
+}
+@media print{
+ .job-city{display:block}
+ .hero .wrap{padding:3pt 0 11pt}
+ .intro{padding-top:7pt}
+ .hero h1{margin:8pt 0}
+ .hero .lead{font-size:10pt;line-height:1.34}
+ .hero .bridge{width:31%}
+ .record article,.record article:last-child{padding-block:7pt}
+ .record article>div p{margin-top:3pt;line-height:1.26}
+ .record h3{margin:4pt 0 2pt}
+ .profile-skills{padding-top:6pt;line-height:1.5}
+ #contact .split{margin-top:8pt;padding-top:6pt}
+}
